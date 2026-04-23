@@ -1,0 +1,238 @@
+- generic [ref=e1]:
+  - generic [ref=e3]:
+    - generic [ref=e1060]:
+      - generic [ref=e1061]:
+        - img [ref=e1063]
+        - generic [ref=e1066]: Displayed data may include sample data. No real transactions will be processed.
+      - generic [ref=e1067]:
+        - generic [ref=e1068]:
+          - generic [ref=e1069]:
+            - img "EPD Commerce Logo" [ref=e1071]
+            - link "Easy charge" [ref=e1072] [cursor=pointer]:
+              - /url: /easy-charge
+              - img [ref=e1074]
+              - text: Easy charge
+            - generic [ref=e1080]:
+              - link "Dashboard" [ref=e1081] [cursor=pointer]:
+                - /url: /dashboard
+                - img [ref=e1083]
+                - text: Dashboard
+              - link "Products" [ref=e1085] [cursor=pointer]:
+                - /url: /products
+                - img [ref=e1087]
+                - text: Products
+              - generic [ref=e1090]:
+                - link "Subscriptions" [ref=e1091] [cursor=pointer]:
+                  - /url: /subscriptions
+                  - img [ref=e1093]
+                  - text: Subscriptions
+                - button "Toggle subscriptions menu" [ref=e1095] [cursor=pointer]:
+                  - img [ref=e1096]
+              - link "Customers" [ref=e1099] [cursor=pointer]:
+                - /url: /customers
+                - img [ref=e1101]
+                - text: Customers
+              - link "Orders" [ref=e1103] [cursor=pointer]:
+                - /url: /orders
+                - img [ref=e1105]
+                - text: Orders
+          - generic [ref=e1109]: Version 1.1.0 EPD Commerce
+          - img "arrow icon" [ref=e1110]
+        - generic [ref=e1111]:
+          - generic [ref=e1112]:
+            - banner [ref=e1113]:
+              - generic [ref=e1114]:
+                - generic [ref=e1124]:
+                  - img [ref=e1126]
+                  - generic [ref=e1128]:
+                    - combobox [ref=e1130]
+                    - generic: Search here...
+                - generic [ref=e1131]:
+                  - button [ref=e1132] [cursor=pointer]:
+                    - img [ref=e1133]
+                  - generic [ref=e1138] [cursor=pointer]: D
+            - button "Open onboarding checklist" [ref=e1140] [cursor=pointer]:
+              - img [ref=e1142]
+          - form [ref=e1146]:
+            - generic [ref=e1147]:
+              - generic [ref=e1148]:
+                - heading "Easy Charge" [level=1] [ref=e1149]
+                - generic [ref=e1150]:
+                  - generic [ref=e1151]: Customer
+                  - generic [ref=e1153]:
+                    - generic: Full Name *
+                    - combobox "Find or add a customer…" [expanded] [active] [ref=e1247]
+                    - generic:
+                      - img
+              - generic [ref=e1155]:
+                - generic [ref=e1156]: Amount / Product
+                - radiogroup [ref=e1159]:
+                  - generic [ref=e1160]:
+                    - radio "Custom Amount" [checked] [ref=e1161] [cursor=pointer]
+                    - radio [checked]
+                    - generic [ref=e1163] [cursor=pointer]: Custom Amount
+                  - generic [ref=e1164]:
+                    - radio "Sell Product(s)" [ref=e1165] [cursor=pointer]
+                    - radio
+                    - generic [ref=e1166] [cursor=pointer]: Sell Product(s)
+                  - generic [ref=e1167]:
+                    - radio "Sell Subscription" [ref=e1168] [cursor=pointer]
+                    - radio
+                    - generic [ref=e1169] [cursor=pointer]: Sell Subscription
+                - generic [ref=e1170]:
+                  - generic [ref=e1173]:
+                    - generic: Amount *
+                    - textbox "Set amount" [ref=e1174]
+                  - generic [ref=e1177]:
+                    - generic: Product name (optional)
+                    - combobox [ref=e1178]
+                    - generic:
+                      - img
+                  - generic [ref=e1181]:
+                    - checkbox "Add shipping details" [ref=e1182] [cursor=pointer]
+                    - checkbox
+                    - generic [ref=e1183]: Add shipping details
+            - generic [ref=e1185]:
+              - generic [ref=e1186]:
+                - heading "Customer" [level=5] [ref=e1188]
+                - paragraph [ref=e1189]: Not set
+              - separator [ref=e1190]
+              - generic [ref=e1191]:
+                - heading "Products" [level=5] [ref=e1192]
+                - paragraph [ref=e1193]: Not set
+              - generic [ref=e1194]:
+                - generic [ref=e1195]:
+                  - generic [ref=e1196]: Subtotal
+                  - generic [ref=e1197]: $0.00
+                - separator [ref=e1198]
+                - generic [ref=e1199]:
+                  - generic [ref=e1200]: Shipping Total
+                  - generic [ref=e1201]: $0.00
+              - generic [ref=e1202]:
+                - separator [ref=e1203]
+                - generic [ref=e1204]:
+                  - generic [ref=e1205]:
+                    - generic [ref=e1206]: Summary
+                    - generic [ref=e1207]: $0.00
+                  - button "Charge" [disabled] [ref=e1209]
+    - button "AI Analytics Assistant" [ref=e1211] [cursor=pointer]:
+      - img [ref=e1212]
+    - generic [ref=e1217]:
+      - generic [ref=e1218]:
+        - heading "AI Analytics Assistant" [level=5] [ref=e1219]
+        - generic [ref=e1220]:
+          - button "Chat History" [ref=e1221] [cursor=pointer]:
+            - img [ref=e1222]
+          - button "New Chat" [ref=e1224] [cursor=pointer]:
+            - img [ref=e1225]
+        - button [ref=e1227] [cursor=pointer]:
+          - img [ref=e1228]
+      - generic [ref=e1231]:
+        - generic [ref=e1233]:
+          - heading "Ask me anything about your business data" [level=4] [ref=e1234]
+          - generic [ref=e1235]:
+            - button "Show me daily revenue for the last 30 days" [ref=e1236] [cursor=pointer]
+            - button "Show me my top 10 customers by spending" [ref=e1237] [cursor=pointer]
+            - button "Show me subscription breakdown by status" [ref=e1238] [cursor=pointer]
+            - button "Show me my best-selling products" [ref=e1239] [cursor=pointer]
+            - button "Show me daily transaction volume this month" [ref=e1240] [cursor=pointer]
+            - button "Show me revenue by order type" [ref=e1241] [cursor=pointer]
+        - generic [ref=e1242]:
+          - textbox "Ask about your data..." [ref=e1243]
+          - button "Send" [disabled] [ref=e1244]:
+            - img [ref=e1245]
+  - alert [ref=e210]: Easy Charge | EPD Commerce
+  - dialog [ref=e1249]:
+    - listbox [ref=e1250]:
+      - option "Playwright TestCustomer / pw.customer.1776884055779@example.com" [ref=e1251] [cursor=pointer]:
+        - generic [ref=e1252]: Playwright TestCustomer / pw.customer.1776884055779@example.com
+      - option "Playwright TestCustomer / pw.customer.1776883466658@example.com" [ref=e1253] [cursor=pointer]:
+        - generic [ref=e1254]: Playwright TestCustomer / pw.customer.1776883466658@example.com
+      - option "Playwright TestUser / playwright.test.customer@example.com" [ref=e1255] [cursor=pointer]:
+        - generic [ref=e1256]: Playwright TestUser / playwright.test.customer@example.com
+      - option "Pamela Harris / p.harris@pamelalawalbuq.com" [ref=e1257] [cursor=pointer]:
+        - generic [ref=e1258]: Pamela Harris / p.harris@pamelalawalbuq.com
+      - option "Doctor Delcavoli / dr.delcavoli@unmhealth.org" [ref=e1259] [cursor=pointer]:
+        - generic [ref=e1260]: Doctor Delcavoli / dr.delcavoli@unmhealth.org
+      - option "Carmen Molina / c.molina@jpwynne.edu" [ref=e1261] [cursor=pointer]:
+        - generic [ref=e1262]: Carmen Molina / c.molina@jpwynne.edu
+      - option "Gaff Montoya / gaff@carteleladio.mx" [ref=e1263] [cursor=pointer]:
+        - generic [ref=e1264]: Gaff Montoya / gaff@carteleladio.mx
+      - option "Juan Bolsa / j.bolsa@carteleladio.mx" [ref=e1265] [cursor=pointer]:
+        - generic [ref=e1266]: Juan Bolsa / j.bolsa@carteleladio.mx
+      - option "Don Eladio Vuente / don.eladio@carteleladio.mx" [ref=e1267] [cursor=pointer]:
+        - generic [ref=e1268]: Don Eladio Vuente / don.eladio@carteleladio.mx
+      - option "Gretchen Schwartz / g.schwartz@graymatter.com" [ref=e1269] [cursor=pointer]:
+        - generic [ref=e1270]: Gretchen Schwartz / g.schwartz@graymatter.com
+      - option "Elliot Schwartz / e.schwartz@graymatter.com" [ref=e1271] [cursor=pointer]:
+        - generic [ref=e1272]: Elliot Schwartz / e.schwartz@graymatter.com
+      - option "Ted Beneke / ted.beneke@benekefab.com" [ref=e1273] [cursor=pointer]:
+        - generic [ref=e1274]: Ted Beneke / ted.beneke@benekefab.com
+      - option "Bogdan Wolynetz / bogdan@bogdanscarwash.com" [ref=e1275] [cursor=pointer]:
+        - generic [ref=e1276]: Bogdan Wolynetz / bogdan@bogdanscarwash.com
+      - option "Kenny Welker / kenny@welkergang.net" [ref=e1277] [cursor=pointer]:
+        - generic [ref=e1278]: Kenny Welker / kenny@welkergang.net
+      - option "Jack Welker / j.welker@welkergang.net" [ref=e1279] [cursor=pointer]:
+        - generic [ref=e1280]: Jack Welker / j.welker@welkergang.net
+      - option "Todd Alquist / t.alquist@vamonospest.com" [ref=e1281] [cursor=pointer]:
+        - generic [ref=e1282]: Todd Alquist / t.alquist@vamonospest.com
+      - option "Lydia Rodarte-Quayle / l.rodartequayle@madrigal-electromotive.de" [ref=e1283] [cursor=pointer]:
+        - generic [ref=e1284]: Lydia Rodarte-Quayle / l.rodartequayle@madrigal-electromotive.de
+      - option "No-Doze Ramirez / nodoze@salamancacartel.mx" [ref=e1285] [cursor=pointer]:
+        - generic [ref=e1286]: No-Doze Ramirez / nodoze@salamancacartel.mx
+      - option "Gonzo Reyes / gonzo@salamancacartel.mx" [ref=e1287] [cursor=pointer]:
+        - generic [ref=e1288]: Gonzo Reyes / gonzo@salamancacartel.mx
+      - option "Leonel Salamanca / leonel.salamanca@salamancacartel.mx" [ref=e1289] [cursor=pointer]:
+        - generic [ref=e1290]: Leonel Salamanca / leonel.salamanca@salamancacartel.mx
+      - option "Marco Salamanca / marco.salamanca@salamancacartel.mx" [ref=e1291] [cursor=pointer]:
+        - generic [ref=e1292]: Marco Salamanca / marco.salamanca@salamancacartel.mx
+      - option "Hector Salamanca / hector.salamanca@casatranquila.org" [ref=e1293] [cursor=pointer]:
+        - generic [ref=e1294]: Hector Salamanca / hector.salamanca@casatranquila.org
+      - option "Tuco Salamanca / tuco.s@salamancacartel.mx" [ref=e1295] [cursor=pointer]:
+        - generic [ref=e1296]: Tuco Salamanca / tuco.s@salamancacartel.mx
+      - option "Mike Ehrmantraut / m.ehrmantraut@ehrmantrautsecurity.com" [ref=e1297] [cursor=pointer]:
+        - generic [ref=e1298]: Mike Ehrmantraut / m.ehrmantraut@ehrmantrautsecurity.com
+      - option "Gale Boetticher / g.boetticher@chemistry.unm.edu" [ref=e1299] [cursor=pointer]:
+        - generic [ref=e1300]: Gale Boetticher / g.boetticher@chemistry.unm.edu
+      - option "Victor Hernandez / victor@loshermanos.com" [ref=e1301] [cursor=pointer]:
+        - generic [ref=e1302]: Victor Hernandez / victor@loshermanos.com
+      - option "Tyrus Kitt / t.kitt@loshermanos.com" [ref=e1303] [cursor=pointer]:
+        - generic [ref=e1304]: Tyrus Kitt / t.kitt@loshermanos.com
+      - option "Gustavo Fring / g.fring@loshermanos.com" [ref=e1305] [cursor=pointer]:
+        - generic [ref=e1306]: Gustavo Fring / g.fring@loshermanos.com
+      - option "Patrick Kuby / p.kuby@bettercallsaul.com" [ref=e1307] [cursor=pointer]:
+        - generic [ref=e1308]: Patrick Kuby / p.kuby@bettercallsaul.com
+      - option "Huell Babineaux / h.babineaux@bettercallsaul.com" [ref=e1309] [cursor=pointer]:
+        - generic [ref=e1310]: Huell Babineaux / h.babineaux@bettercallsaul.com
+      - option "Saul Goodman / s.goodman@bettercallsaul.com" [ref=e1311] [cursor=pointer]:
+        - generic [ref=e1312]: Saul Goodman / s.goodman@bettercallsaul.com
+      - option "Linda Ramey / l.ramey@dea.gov" [ref=e1313] [cursor=pointer]:
+        - generic [ref=e1314]: Linda Ramey / l.ramey@dea.gov
+      - option "George Merkert / g.merkert@dea.gov" [ref=e1315] [cursor=pointer]:
+        - generic [ref=e1316]: George Merkert / g.merkert@dea.gov
+      - option "Steven Gomez / s.gomez@dea.gov" [ref=e1317] [cursor=pointer]:
+        - generic [ref=e1318]: Steven Gomez / s.gomez@dea.gov
+      - option "Marie Schrader / marie.schrader@presbyterian.org" [ref=e1319] [cursor=pointer]:
+        - generic [ref=e1320]: Marie Schrader / marie.schrader@presbyterian.org
+      - option "Hank Schrader / h.schrader@dea.gov" [ref=e1321] [cursor=pointer]:
+        - generic [ref=e1322]: Hank Schrader / h.schrader@dea.gov
+      - option "Brock Cantillo / brock.cantillo@riorancho.k12.nm.us" [ref=e1323] [cursor=pointer]:
+        - generic [ref=e1324]: Brock Cantillo / brock.cantillo@riorancho.k12.nm.us
+      - option "Andrea Cantillo / andrea.cantillo@casabuena.org" [ref=e1325] [cursor=pointer]:
+        - generic [ref=e1326]: Andrea Cantillo / andrea.cantillo@casabuena.org
+      - option "Christian Ortega / combo.ortega@gmail.com" [ref=e1327] [cursor=pointer]:
+        - generic [ref=e1328]: Christian Ortega / combo.ortega@gmail.com
+      - option "Skinny Pete / skinnypete505@hotmail.com" [ref=e1329] [cursor=pointer]:
+        - generic [ref=e1330]: Skinny Pete / skinnypete505@hotmail.com
+      - option "Brandon Mayhew / badger.mayhew@gmail.com" [ref=e1331] [cursor=pointer]:
+        - generic [ref=e1332]: Brandon Mayhew / badger.mayhew@gmail.com
+      - option "Jane Margolis / jane.margolis@art.net" [ref=e1333] [cursor=pointer]:
+        - generic [ref=e1334]: Jane Margolis / jane.margolis@art.net
+      - option "Jesse Pinkman / cap.cook@protonmail.com" [ref=e1335] [cursor=pointer]:
+        - generic [ref=e1336]: Jesse Pinkman / cap.cook@protonmail.com
+      - option "Walter Jr White / flynn.white@jpwynne.edu" [ref=e1337] [cursor=pointer]:
+        - generic [ref=e1338]: Walter Jr White / flynn.white@jpwynne.edu
+      - option "Skyler White / skyler.white@a1acarwash.com" [ref=e1339] [cursor=pointer]:
+        - generic [ref=e1340]: Skyler White / skyler.white@a1acarwash.com
+      - option "Walter White / w.white@jpwynne.edu" [ref=e1341] [cursor=pointer]:
+        - generic [ref=e1342]: Walter White / w.white@jpwynne.edu

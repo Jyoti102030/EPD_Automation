@@ -1,0 +1,16 @@
+{
+  "starterWeeklySubscription": {
+    "templateName": "Starter Weekly",
+    "customerName": "Pamela Harris",
+    "customerEmail": "p.harris@pamelalawalbuq.com"
+  },
+  "professionalMonthlySubscription": {
+    "templateName": "Professional Monthly",
+    "customerName": "Pamela Harris",
+    "customerEmail": "p.harris@pamelalawalbuq.com"
+  },
+  "mockSubscription": {
+    "templateName": "Starter Weekly",
+    "customerName": "Pamela Harris"
+  }
+}

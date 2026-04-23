@@ -1,0 +1,22 @@
+{
+  "validCustomer": {
+    "firstName": "Playwright",
+    "lastName": "TestCustomer",
+    "phone": "5559876543",
+    "email": "pw.customer@example.com",
+    "company": "Playwright QA Corp"
+  },
+  "minimalCustomer": {
+    "firstName": "PW",
+    "lastName": "MinCustomer",
+    "phone": "5550001111",
+    "email": "pw.minimal@example.com"
+  },
+  "mockCustomer": {
+    "firstName": "Mock",
+    "lastName": "APICustomer",
+    "phone": "5551112222",
+    "email": "pw.mock@example.com",
+    "company": "Mock Corp"
+  }
+}

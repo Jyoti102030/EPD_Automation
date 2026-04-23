@@ -1,0 +1,1 @@
+{"success":false,"error":{"message":"\"products[0].requiresShipping\" must be a boolean","error":"Bad Request","statusCode":400},"timestamp":"2026-04-22T20:30:37.050Z"}

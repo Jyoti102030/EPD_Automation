@@ -1,0 +1,5 @@
+[    1450ms] [ERROR] Failed to load resource: the server responded with a status of 401 () @ https://api-staging.dev1.epd.com/merchant-info:0
+[    1455ms] [ERROR] Failed to load resource: the server responded with a status of 401 () @ https://api-staging.dev1.epd.com/api/v1/users/me/permissions:0
+[    1459ms] [ERROR] Failed to load resource: the server responded with a status of 401 () @ https://api-staging.dev1.epd.com/merchant-account/logo:0
+[    1462ms] [ERROR] Failed to load resource: the server responded with a status of 401 () @ https://api-staging.dev1.epd.com/auth/companies:0
+[    1741ms] [ERROR] Failed to load resource: the server responded with a status of 401 () @ https://api-staging.dev1.epd.com/merchant-info:0

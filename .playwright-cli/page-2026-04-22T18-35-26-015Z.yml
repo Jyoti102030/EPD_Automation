@@ -1,0 +1,114 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e3]:
+    - generic [ref=e806]:
+      - generic [ref=e807]:
+        - img [ref=e809]
+        - generic [ref=e812]: Displayed data may include sample data. No real transactions will be processed.
+      - generic [ref=e813]:
+        - generic [ref=e814]:
+          - generic [ref=e815]:
+            - img "EPD Commerce Logo" [ref=e817]
+            - link "Easy charge" [ref=e818] [cursor=pointer]:
+              - /url: /easy-charge
+              - img [ref=e820]
+              - text: Easy charge
+            - generic [ref=e826]:
+              - link "Dashboard" [ref=e827] [cursor=pointer]:
+                - /url: /dashboard
+                - img [ref=e829]
+                - text: Dashboard
+              - link "Products" [ref=e831] [cursor=pointer]:
+                - /url: /products
+                - img [ref=e833]
+                - text: Products
+              - generic [ref=e836]:
+                - link "Subscriptions" [ref=e837] [cursor=pointer]:
+                  - /url: /subscriptions
+                  - img [ref=e839]
+                  - text: Subscriptions
+                - button "Toggle subscriptions menu" [ref=e841] [cursor=pointer]:
+                  - img [ref=e842]
+              - link "Customers" [ref=e845] [cursor=pointer]:
+                - /url: /customers
+                - img [ref=e847]
+                - text: Customers
+              - link "Orders" [ref=e849] [cursor=pointer]:
+                - /url: /orders
+                - img [ref=e851]
+                - text: Orders
+          - generic [ref=e855]: Version 1.1.0 EPD Commerce
+          - img "arrow icon" [ref=e856]
+        - generic [ref=e859]:
+          - banner [ref=e860]:
+            - heading "Add customer" [level=1] [ref=e862]
+            - generic [ref=e864]:
+              - button "Cancel" [ref=e865] [cursor=pointer]
+              - button "Add customer" [ref=e866] [cursor=pointer]
+          - form [ref=e867]:
+            - generic [ref=e868]:
+              - generic [ref=e869]:
+                - heading "General" [level=2] [ref=e870]
+                - generic [ref=e871]:
+                  - generic [ref=e873]:
+                    - generic: First Name *
+                    - textbox "First Name" [ref=e874]
+                  - generic [ref=e876]:
+                    - generic: Last Name *
+                    - textbox "Last Name" [ref=e877]
+                - generic [ref=e878]:
+                  - generic [ref=e880]:
+                    - generic [ref=e881]:
+                      - generic: Country Code *
+                      - combobox [ref=e882] [cursor=pointer]:
+                        - generic: US (+1)
+                        - generic:
+                          - img
+                    - combobox [ref=e883]
+                  - generic [ref=e886]:
+                    - generic: Phone Number *
+                    - textbox "(XXX) XXX-XXXX" [ref=e887]
+                - generic [ref=e889]:
+                  - generic: E-mail *
+                  - textbox "email@gmail.com" [ref=e890]
+                - generic [ref=e892]:
+                  - generic: Company
+                  - textbox "Company name" [ref=e893]
+              - generic [ref=e894]:
+                - heading "Payment Method" [level=2] [ref=e895]
+                - button "Add new card" [ref=e896] [cursor=pointer]:
+                  - generic [ref=e897]:
+                    - img [ref=e898]
+                    - text: Add new card
+            - generic [ref=e902]:
+              - heading "Shipping" [level=2] [ref=e903]
+              - button "Add new shipping address" [ref=e904] [cursor=pointer]:
+                - generic [ref=e905]:
+                  - img [ref=e906]
+                  - text: Add new shipping address
+    - button "AI Analytics Assistant" [ref=e910] [cursor=pointer]:
+      - img [ref=e911]
+    - generic [ref=e916]:
+      - generic [ref=e917]:
+        - heading "AI Analytics Assistant" [level=5] [ref=e918]
+        - generic [ref=e919]:
+          - button "Chat History" [ref=e920] [cursor=pointer]:
+            - img [ref=e921]
+          - button "New Chat" [ref=e923] [cursor=pointer]:
+            - img [ref=e924]
+        - button [ref=e926] [cursor=pointer]:
+          - img [ref=e927]
+      - generic [ref=e930]:
+        - generic [ref=e932]:
+          - heading "Ask me anything about your business data" [level=4] [ref=e933]
+          - generic [ref=e934]:
+            - button "Show me daily revenue for the last 30 days" [ref=e935] [cursor=pointer]
+            - button "Show me my top 10 customers by spending" [ref=e936] [cursor=pointer]
+            - button "Show me subscription breakdown by status" [ref=e937] [cursor=pointer]
+            - button "Show me my best-selling products" [ref=e938] [cursor=pointer]
+            - button "Show me daily transaction volume this month" [ref=e939] [cursor=pointer]
+            - button "Show me revenue by order type" [ref=e940] [cursor=pointer]
+        - generic [ref=e941]:
+          - textbox "Ask about your data..." [ref=e942]
+          - button "Send" [disabled] [ref=e943]:
+            - img [ref=e944]
+  - alert [ref=e805]: Add Customer | EPD Commerce

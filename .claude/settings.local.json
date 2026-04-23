@@ -1,0 +1,31 @@
+{
+  "permissions": {
+    "allow": [
+      "Skill(playwright-cli)",
+      "Bash(playwright-cli open *)",
+      "Bash(playwright-cli fill *)",
+      "Bash(playwright-cli click *)",
+      "Bash(playwright-cli eval *)",
+      "Bash(playwright-cli close-all *)",
+      "Bash(npx playwright *)",
+      "Bash(playwright-cli state-load *)",
+      "Bash(playwright-cli goto *)",
+      "Bash(playwright-cli snapshot *)",
+      "Bash(playwright-cli press *)",
+      "Bash(playwright-cli close *)",
+      "Bash(npx --no-install playwright-cli open --browser=chromium)",
+      "Bash(playwright-cli tracing-start *)",
+      "Bash(playwright-cli run-code *)",
+      "Bash(playwright-cli tracing-stop *)",
+      "Bash(python3 -c \" import json, re with open\\('C:/Users/Admin/EPD_Prod/.playwright-cli/traces/trace-1776881830459.network', 'r', encoding='utf-8'\\) as f: for line in f: try: obj = json.loads\\(line\\) if obj.get\\('type'\\) == 'resource-snapshot': req = obj['snapshot']['request'] if req['method'] == 'POST': print\\('POST:', req['url']\\) except: pass \")",
+      "Bash(python3 *)",
+      "Bash(node *)",
+      "Bash(playwright-cli screenshot *)",
+      "Bash(python -c ' *)",
+      "Bash(playwright-cli reload *)",
+      "Bash(python *)",
+      "Bash(playwright-cli network *)",
+      "Bash(playwright-cli console *)"
+    ]
+  }
+}

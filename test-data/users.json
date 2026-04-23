@@ -1,0 +1,14 @@
+{
+  "admin": {
+    "email": "test2000@gmail.com",
+    "password": "Admin@123",
+    "role": "admin"
+  },
+  "invalidCredentials": {
+    "email": "test2000@gmail.com",
+    "password": "WrongPass@999"
+  },
+  "unregisteredEmail": {
+    "email": "newuser_auto@test.com"
+  }
+}

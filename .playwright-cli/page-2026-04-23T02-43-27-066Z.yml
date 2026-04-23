@@ -1,0 +1,25 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e4]:
+    - img "Left decorative rectangles"
+    - img "Right decorative rectangles"
+    - banner [ref=e5]:
+      - img "EPD Commerce Logo" [ref=e6]
+    - main [ref=e7]:
+      - generic [ref=e33]:
+        - heading "Log in" [level=1] [ref=e34]
+        - generic [ref=e35]:
+          - generic [ref=e36]: Welcome back, test2000@gmail.com
+          - button "Change e-mail" [ref=e37] [cursor=pointer]
+        - generic [ref=e38]:
+          - generic [ref=e40]:
+            - generic: Password *
+            - textbox "Enter your password" [ref=e41]
+            - button [ref=e43] [cursor=pointer]:
+              - img [ref=e44]
+          - button "Forgot password?" [ref=e48] [cursor=pointer]
+          - button "Log In" [disabled] [ref=e50]
+    - contentinfo [ref=e29]:
+      - link "Privacy Policy" [ref=e30] [cursor=pointer]:
+        - /url: https://epd.com/privacy
+      - generic [ref=e31]: Copyright © 2026 EPD Commerce. All Rights Reserved.
+  - alert [ref=e32]

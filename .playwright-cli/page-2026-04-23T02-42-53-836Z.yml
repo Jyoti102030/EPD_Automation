@@ -1,0 +1,25 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e4]:
+    - img "Left decorative rectangles"
+    - img "Right decorative rectangles"
+    - banner [ref=e5]:
+      - img "EPD Commerce Logo" [ref=e6]
+    - main [ref=e7]:
+      - generic [ref=e9]:
+        - heading "Welcome to EPD Commerce" [level=1] [ref=e10]
+        - generic [ref=e11]:
+          - generic [ref=e13]:
+            - generic: E-mail *
+            - textbox "email@example.com" [ref=e14]
+          - generic [ref=e15]:
+            - button "Continue" [disabled] [ref=e16]
+            - generic [ref=e19]: or
+            - button "Continue with Google" [ref=e21] [cursor=pointer]:
+              - generic [ref=e22]:
+                - img [ref=e24]
+                - text: Continue with Google
+    - contentinfo [ref=e29]:
+      - link "Privacy Policy" [ref=e30] [cursor=pointer]:
+        - /url: https://epd.com/privacy
+      - generic [ref=e31]: Copyright © 2026 EPD Commerce. All Rights Reserved.
+  - alert [ref=e32]

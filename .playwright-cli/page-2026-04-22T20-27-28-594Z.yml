@@ -1,0 +1,272 @@
+- generic [ref=e1]:
+  - generic [ref=e3]:
+    - generic [ref=e9]:
+      - generic [ref=e10]:
+        - img [ref=e12]
+        - generic [ref=e15]: Displayed data may include sample data. No real transactions will be processed.
+      - generic [ref=e16]:
+        - generic [ref=e17]:
+          - generic [ref=e18]:
+            - img "EPD Commerce Logo" [ref=e20]
+            - link "Easy charge" [ref=e21] [cursor=pointer]:
+              - /url: /easy-charge
+              - img [ref=e23]
+              - text: Easy charge
+            - generic [ref=e29]:
+              - link "Dashboard" [ref=e30] [cursor=pointer]:
+                - /url: /dashboard
+                - img [ref=e32]
+                - text: Dashboard
+              - link "Products" [ref=e34] [cursor=pointer]:
+                - /url: /products
+                - img [ref=e36]
+                - text: Products
+              - generic [ref=e39]:
+                - link "Subscriptions" [ref=e40] [cursor=pointer]:
+                  - /url: /subscriptions
+                  - img [ref=e42]
+                  - text: Subscriptions
+                - button "Toggle subscriptions menu" [ref=e44] [cursor=pointer]:
+                  - img [ref=e45]
+              - link "Customers" [ref=e48] [cursor=pointer]:
+                - /url: /customers
+                - img [ref=e50]
+                - text: Customers
+              - link "Orders" [ref=e52] [cursor=pointer]:
+                - /url: /orders
+                - img [ref=e54]
+                - text: Orders
+          - generic [ref=e58]: Version 1.1.0 EPD Commerce
+          - img "arrow icon" [ref=e59]
+        - generic [ref=e60]:
+          - generic [ref=e61]:
+            - banner [ref=e62]:
+              - generic [ref=e63]:
+                - generic [ref=e73]:
+                  - img [ref=e75]
+                  - generic [ref=e77]:
+                    - combobox [ref=e79]
+                    - generic: Search here...
+                - generic [ref=e80]:
+                  - button [ref=e81] [cursor=pointer]:
+                    - img [ref=e82]
+                  - generic [ref=e87] [cursor=pointer]: D
+            - generic [ref=e92]:
+              - generic [ref=e93]:
+                - generic [ref=e94]:
+                  - generic [ref=e95]:
+                    - img [ref=e96]
+                    - generic [ref=e99]: Onboarding
+                    - generic [ref=e100]: 1/4 steps
+                  - button "Close onboarding" [ref=e101] [cursor=pointer]:
+                    - img [ref=e102]
+                - paragraph [ref=e105]: To help you get started smoothly, we recommend beginning with this checklist
+              - generic [ref=e106]:
+                - generic [ref=e107]:
+                  - button "Products Import" [ref=e108] [cursor=pointer]:
+                    - generic [ref=e109]:
+                      - img [ref=e111]
+                      - generic [ref=e113]: Products Import
+                    - img [ref=e116]
+                  - generic [ref=e120]:
+                    - paragraph [ref=e121]: We can import products from your website. See how it works.
+                    - button "Start import" [ref=e123] [cursor=pointer]
+                - button "Discover Easy Charge" [ref=e125] [cursor=pointer]:
+                  - generic [ref=e126]:
+                    - img [ref=e128]
+                    - generic [ref=e130]: Discover Easy Charge
+                  - img [ref=e133]
+                - button "Explore Checkout Experience" [ref=e137] [cursor=pointer]:
+                  - generic [ref=e138]:
+                    - img [ref=e140]
+                    - generic [ref=e142]: Explore Checkout Experience
+                  - img [ref=e145]
+                - button "Monitor Your Growth" [ref=e149] [cursor=pointer]:
+                  - generic [ref=e150]:
+                    - img [ref=e152]
+                    - generic [ref=e154]: Monitor Your Growth
+                  - img [ref=e157]
+          - generic [ref=e161]:
+            - generic [ref=e163]:
+              - heading "Dashboard" [level=1] [ref=e165]
+              - generic [ref=e166]:
+                - generic [ref=e167]:
+                  - generic [ref=e168] [cursor=pointer]:
+                    - img [ref=e170]
+                    - generic [ref=e173]: MTD
+                  - generic [ref=e175] [cursor=pointer]: Last 30 days
+                  - generic [ref=e177] [cursor=pointer]: YTD
+                  - generic [ref=e179] [cursor=pointer]: Date Range
+                - button "1 Apr – 23 Apr 2026" [ref=e181] [cursor=pointer]:
+                  - img [ref=e182]
+                  - text: 1 Apr – 23 Apr 2026
+                  - img [ref=e186]
+            - generic [ref=e188]:
+              - generic [ref=e190]:
+                - generic [ref=e192]:
+                  - generic [ref=e193]:
+                    - generic [ref=e194]: Revenue
+                    - img [ref=e195]
+                  - generic [ref=e197]: $16.3k
+                - generic [ref=e199]:
+                  - generic [ref=e200]:
+                    - generic [ref=e201]: Products sold
+                    - img [ref=e202]
+                  - generic [ref=e204]: "56"
+                - generic [ref=e206]:
+                  - generic [ref=e207]:
+                    - generic [ref=e208]: Sales
+                    - img [ref=e209]
+                  - generic [ref=e211]: "71"
+                - generic [ref=e213]:
+                  - generic [ref=e214]:
+                    - generic [ref=e215]: New subscriptions
+                    - img [ref=e216]
+                  - generic [ref=e218]: "13"
+              - generic [ref=e219]:
+                - generic [ref=e220]:
+                  - generic [ref=e221]:
+                    - generic [ref=e222]: Revenue
+                    - generic [ref=e223]:
+                      - img [ref=e225] [cursor=pointer]
+                      - img [ref=e228] [cursor=pointer]
+                  - generic [ref=e232]:
+                    - img [ref=e233]:
+                      - generic [ref=e236]:
+                        - generic "$2.5k" [ref=e237]
+                        - generic "$2.0k" [ref=e238]
+                        - generic "$1.5k" [ref=e239]
+                        - generic "$1.0k" [ref=e240]
+                        - generic "$500.00" [ref=e241]
+                        - generic "$0.00" [ref=e242]
+                      - generic [ref=e251]:
+                        - generic "Apr 01" [ref=e252]
+                        - generic "Apr 04" [ref=e253]
+                        - generic "Apr 08" [ref=e254]
+                        - generic "Apr 12" [ref=e255]
+                        - generic "Apr 15" [ref=e256]
+                        - generic "Apr 19" [ref=e257]
+                    - generic: ●
+                - generic [ref=e258]:
+                  - generic [ref=e259]:
+                    - generic [ref=e260]: Sales
+                    - generic [ref=e261]:
+                      - img [ref=e263] [cursor=pointer]
+                      - img [ref=e266] [cursor=pointer]
+                  - generic [ref=e270]:
+                    - img [ref=e271]:
+                      - generic [ref=e274]:
+                        - generic "15" [ref=e275]
+                        - generic "10" [ref=e276]
+                        - generic "5" [ref=e277]
+                        - generic "0" [ref=e278]
+                      - generic [ref=e287]:
+                        - generic "Apr 01" [ref=e288]
+                        - generic "Apr 04" [ref=e289]
+                        - generic "Apr 08" [ref=e290]
+                        - generic "Apr 12" [ref=e291]
+                        - generic "Apr 15" [ref=e292]
+                        - generic "Apr 19" [ref=e293]
+                    - generic: ●
+                - generic [ref=e294]:
+                  - generic [ref=e295]:
+                    - generic [ref=e296]: New subscriptions
+                    - generic [ref=e297]:
+                      - img [ref=e299] [cursor=pointer]
+                      - img [ref=e302] [cursor=pointer]
+                  - generic [ref=e306]:
+                    - img [ref=e307]:
+                      - generic [ref=e310]:
+                        - generic "15" [ref=e311]
+                        - generic "10" [ref=e312]
+                        - generic "5" [ref=e313]
+                        - generic "0" [ref=e314]
+                      - generic [ref=e323]:
+                        - generic "Apr 01" [ref=e324]
+                        - generic "Apr 04" [ref=e325]
+                        - generic "Apr 08" [ref=e326]
+                        - generic "Apr 12" [ref=e327]
+                        - generic "Apr 15" [ref=e328]
+                        - generic "Apr 19" [ref=e329]
+                    - generic: ●
+                - generic [ref=e330]:
+                  - generic [ref=e331]:
+                    - generic [ref=e332]: Top products by revenue
+                    - img [ref=e333]
+                  - generic [ref=e335]:
+                    - generic [ref=e336]:
+                      - generic [ref=e337]:
+                        - generic [ref=e338]: Enterprise License
+                        - img "image" [ref=e340]
+                      - generic [ref=e341]:
+                        - generic [ref=e342]: Consultation Fee
+                        - img "image" [ref=e344]
+                      - generic [ref=e345]:
+                        - generic [ref=e346]: Priority Support Plan
+                        - img "image" [ref=e348]
+                      - generic [ref=e349]:
+                        - generic [ref=e350]: Setup & Onboarding
+                        - img "image" [ref=e352]
+                      - generic [ref=e353]:
+                        - generic [ref=e354]: Premium Service Package
+                        - img "image" [ref=e356]
+                    - img [ref=e360]:
+                      - generic [ref=e362]:
+                        - generic [ref=e365]:
+                          - generic:
+                            - generic:
+                              - generic: $6,774.40
+                            - generic:
+                              - generic: $2,898.25
+                            - generic:
+                              - generic: $2,688.17
+                            - generic:
+                              - generic: $2,106.39
+                            - generic:
+                              - generic: $897.15
+                        - generic [ref=e378]:
+                          - generic "$8,000.00" [ref=e379]
+                          - generic "$6,000.00" [ref=e380]
+                          - generic "$4,000.00" [ref=e381]
+                          - generic "$2,000.00" [ref=e382]
+                          - generic "$0.00" [ref=e383]
+    - button "AI Analytics Assistant" [ref=e385] [cursor=pointer]:
+      - img [ref=e386]
+    - generic [ref=e391]:
+      - generic [ref=e392]:
+        - heading "AI Analytics Assistant" [level=5] [ref=e393]
+        - generic [ref=e394]:
+          - button "Chat History" [ref=e395] [cursor=pointer]:
+            - img [ref=e396]
+          - button "New Chat" [ref=e398] [cursor=pointer]:
+            - img [ref=e399]
+        - button [ref=e401] [cursor=pointer]:
+          - img [ref=e402]
+      - generic [ref=e405]:
+        - generic [ref=e407]:
+          - heading "Ask me anything about your business data" [level=4] [ref=e408]
+          - generic [ref=e409]:
+            - button "Show me daily revenue for the last 30 days" [ref=e410] [cursor=pointer]
+            - button "Show me my top 10 customers by spending" [ref=e411] [cursor=pointer]
+            - button "Show me subscription breakdown by status" [ref=e412] [cursor=pointer]
+            - button "Show me my best-selling products" [ref=e413] [cursor=pointer]
+            - button "Show me daily transaction volume this month" [ref=e414] [cursor=pointer]
+            - button "Show me revenue by order type" [ref=e415] [cursor=pointer]
+        - generic [ref=e416]:
+          - textbox "Ask about your data..." [ref=e417]
+          - button "Send" [disabled] [ref=e418]:
+            - img [ref=e419]
+  - alert [ref=e8]: Dashboard | EPD Commerce
+  - menu "D" [active] [ref=e422]:
+    - menuitem "Account" [ref=e423] [cursor=pointer]:
+      - img [ref=e425]
+      - generic [ref=e428]: Account
+    - menuitem "Login & Security" [ref=e429] [cursor=pointer]:
+      - img [ref=e431]
+      - generic [ref=e434]: Login & Security
+    - menuitem "User Management" [ref=e435] [cursor=pointer]:
+      - img [ref=e437]
+      - generic [ref=e439]: User Management
+    - menuitem "Log out" [ref=e440] [cursor=pointer]:
+      - img [ref=e442]
+      - generic [ref=e445]: Log out

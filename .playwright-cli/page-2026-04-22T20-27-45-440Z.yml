@@ -1,0 +1,195 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e3]:
+    - generic [ref=e446]:
+      - generic [ref=e447]:
+        - img [ref=e449]
+        - generic [ref=e452]: Displayed data may include sample data. No real transactions will be processed.
+      - generic [ref=e453]:
+        - generic [ref=e454]:
+          - generic [ref=e455]:
+            - img "EPD Commerce Logo" [ref=e457]
+            - link "Easy charge" [ref=e458] [cursor=pointer]:
+              - /url: /easy-charge
+              - img [ref=e460]
+              - text: Easy charge
+            - generic [ref=e466]:
+              - link "Dashboard" [ref=e467] [cursor=pointer]:
+                - /url: /dashboard
+                - img [ref=e469]
+                - text: Dashboard
+              - link "Products" [ref=e471] [cursor=pointer]:
+                - /url: /products
+                - img [ref=e473]
+                - text: Products
+              - generic [ref=e476]:
+                - link "Subscriptions" [ref=e477] [cursor=pointer]:
+                  - /url: /subscriptions
+                  - img [ref=e479]
+                  - text: Subscriptions
+                - button "Toggle subscriptions menu" [ref=e481] [cursor=pointer]:
+                  - img [ref=e482]
+              - link "Customers" [ref=e485] [cursor=pointer]:
+                - /url: /customers
+                - img [ref=e487]
+                - text: Customers
+              - link "Orders" [ref=e489] [cursor=pointer]:
+                - /url: /orders
+                - img [ref=e491]
+                - text: Orders
+          - generic [ref=e495]: Version 1.1.0 EPD Commerce
+          - img "arrow icon" [ref=e496]
+        - generic [ref=e497]:
+          - generic [ref=e498]:
+            - banner [ref=e499]:
+              - generic [ref=e500]:
+                - generic [ref=e510]:
+                  - img [ref=e512]
+                  - generic [ref=e514]:
+                    - combobox [ref=e516]
+                    - generic: Search here...
+                - generic [ref=e517]:
+                  - button [ref=e518] [cursor=pointer]:
+                    - img [ref=e519]
+                  - generic [ref=e524] [cursor=pointer]: D
+            - generic [ref=e529]:
+              - generic [ref=e530]:
+                - generic [ref=e531]:
+                  - generic [ref=e532]:
+                    - img [ref=e533]
+                    - generic [ref=e536]: Onboarding
+                    - generic [ref=e537]: 1/4 steps
+                  - button "Close onboarding" [ref=e538] [cursor=pointer]:
+                    - img [ref=e539]
+                - paragraph [ref=e542]: To help you get started smoothly, we recommend beginning with this checklist
+              - generic [ref=e543]:
+                - generic [ref=e544]:
+                  - button "Products Import" [ref=e545] [cursor=pointer]:
+                    - generic [ref=e546]:
+                      - img [ref=e548]
+                      - generic [ref=e550]: Products Import
+                    - img [ref=e553]
+                  - generic [ref=e557]:
+                    - paragraph [ref=e558]: We can import products from your website. See how it works.
+                    - button "Start import" [ref=e560] [cursor=pointer]
+                - button "Discover Easy Charge" [ref=e562] [cursor=pointer]:
+                  - generic [ref=e563]:
+                    - img [ref=e565]
+                    - generic [ref=e567]: Discover Easy Charge
+                  - img [ref=e570]
+                - button "Explore Checkout Experience" [ref=e574] [cursor=pointer]:
+                  - generic [ref=e575]:
+                    - img [ref=e577]
+                    - generic [ref=e579]: Explore Checkout Experience
+                  - img [ref=e582]
+                - button "Monitor Your Growth" [ref=e586] [cursor=pointer]:
+                  - generic [ref=e587]:
+                    - img [ref=e589]
+                    - generic [ref=e591]: Monitor Your Growth
+                  - img [ref=e594]
+          - generic [ref=e598]:
+            - heading "Company Information" [level=1] [ref=e600]
+            - generic [ref=e601]:
+              - generic [ref=e602]:
+                - generic [ref=e603]:
+                  - generic [ref=e604]:
+                    - generic [ref=e606]: D
+                    - generic [ref=e607]: Dapton Tech.
+                  - button "Edit" [ref=e608] [cursor=pointer]:
+                    - img [ref=e609]
+                - generic [ref=e613]:
+                  - img [ref=e614]
+                  - generic [ref=e616]: Add a valid office address
+                - generic [ref=e617]:
+                  - generic [ref=e618]:
+                    - generic [ref=e619]: Contacts
+                    - generic [ref=e620]:
+                      - img [ref=e622]
+                      - generic [ref=e624]:
+                        - generic [ref=e625]: "-"
+                        - generic [ref=e626]: Office phone number
+                    - generic [ref=e627]:
+                      - img [ref=e629]
+                      - generic [ref=e632]:
+                        - link "test2000@gmail.com" [ref=e633] [cursor=pointer]:
+                          - /url: mailto:test2000@gmail.com
+                        - generic [ref=e634]: Owner email
+                    - generic [ref=e635]:
+                      - img [ref=e637]
+                      - generic [ref=e639]:
+                        - generic [ref=e640]: "-"
+                        - generic [ref=e641]: Office address
+                    - generic [ref=e642]:
+                      - img [ref=e644]
+                      - generic [ref=e646]:
+                        - generic [ref=e647]: Tester mohanty
+                        - generic [ref=e648]: Contact name
+                    - generic [ref=e649]:
+                      - img [ref=e651]
+                      - generic [ref=e653]:
+                        - generic [ref=e654]: "-"
+                        - generic [ref=e655]: Contact phone number
+                    - generic [ref=e656]:
+                      - img [ref=e658]
+                      - generic [ref=e661]:
+                        - link "test2000@gmail.com" [ref=e662] [cursor=pointer]:
+                          - /url: mailto:test2000@gmail.com
+                        - generic [ref=e663]: Contact email
+                    - generic [ref=e664]:
+                      - img [ref=e666]
+                      - generic [ref=e669]:
+                        - generic [ref=e670]: 2026-04-22
+                        - generic [ref=e671]: Signup date
+                  - generic [ref=e672]:
+                    - generic [ref=e673]:
+                      - generic [ref=e674]:
+                        - generic [ref=e675]: Payment methods
+                        - button "Add method" [ref=e676] [cursor=pointer]:
+                          - generic [ref=e677]:
+                            - img [ref=e679]
+                            - text: Add method
+                      - generic [ref=e683]:
+                        - img "ACH account logo" [ref=e685]
+                        - generic [ref=e686]:
+                          - generic [ref=e687]:
+                            - text: Checking Account ****6789
+                            - generic [ref=e688]: Default
+                          - generic [ref=e690]: "021000021"
+                          - generic [ref=e691]: Sandbox Test Bank
+                    - generic [ref=e692]:
+                      - generic [ref=e693]: Payment providers
+                      - generic [ref=e695]:
+                        - img "Maverick logo" [ref=e697]
+                        - generic [ref=e698]: Maverick
+              - generic [ref=e699]:
+                - generic [ref=e700]: Platform Fees
+                - generic [ref=e703]:
+                  - generic [ref=e704]: Current month
+                  - generic [ref=e705]: $0.00
+                - generic [ref=e707]: Receipts
+    - button "AI Analytics Assistant" [ref=e709] [cursor=pointer]:
+      - img [ref=e710]
+    - generic [ref=e715]:
+      - generic [ref=e716]:
+        - heading "AI Analytics Assistant" [level=5] [ref=e717]
+        - generic [ref=e718]:
+          - button "Chat History" [ref=e719] [cursor=pointer]:
+            - img [ref=e720]
+          - button "New Chat" [ref=e722] [cursor=pointer]:
+            - img [ref=e723]
+        - button [ref=e725] [cursor=pointer]:
+          - img [ref=e726]
+      - generic [ref=e729]:
+        - generic [ref=e731]:
+          - heading "Ask me anything about your business data" [level=4] [ref=e732]
+          - generic [ref=e733]:
+            - button "Show me daily revenue for the last 30 days" [ref=e734] [cursor=pointer]
+            - button "Show me my top 10 customers by spending" [ref=e735] [cursor=pointer]
+            - button "Show me subscription breakdown by status" [ref=e736] [cursor=pointer]
+            - button "Show me my best-selling products" [ref=e737] [cursor=pointer]
+            - button "Show me daily transaction volume this month" [ref=e738] [cursor=pointer]
+            - button "Show me revenue by order type" [ref=e739] [cursor=pointer]
+        - generic [ref=e740]:
+          - textbox "Ask about your data..." [ref=e741]
+          - button "Send" [disabled] [ref=e742]:
+            - img [ref=e743]
+  - alert [ref=e8]: Company Information | EPD Commerce

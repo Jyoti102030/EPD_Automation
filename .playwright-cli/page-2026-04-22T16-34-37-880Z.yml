@@ -1,0 +1,114 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e3]:
+    - generic [ref=e680]:
+      - generic [ref=e681]:
+        - img [ref=e683]
+        - generic [ref=e686]: Displayed data may include sample data. No real transactions will be processed.
+      - generic [ref=e687]:
+        - generic [ref=e688]:
+          - generic [ref=e689]:
+            - img "EPD Commerce Logo" [ref=e691]
+            - link "Easy charge" [ref=e692] [cursor=pointer]:
+              - /url: /easy-charge
+              - img [ref=e694]
+              - text: Easy charge
+            - generic [ref=e700]:
+              - link "Dashboard" [ref=e701] [cursor=pointer]:
+                - /url: /dashboard
+                - img [ref=e703]
+                - text: Dashboard
+              - link "Products" [ref=e705] [cursor=pointer]:
+                - /url: /products
+                - img [ref=e707]
+                - text: Products
+              - generic [ref=e710]:
+                - link "Subscriptions" [ref=e711] [cursor=pointer]:
+                  - /url: /subscriptions
+                  - img [ref=e713]
+                  - text: Subscriptions
+                - button "Toggle subscriptions menu" [ref=e715] [cursor=pointer]:
+                  - img [ref=e716]
+              - link "Customers" [ref=e719] [cursor=pointer]:
+                - /url: /customers
+                - img [ref=e721]
+                - text: Customers
+              - link "Orders" [ref=e723] [cursor=pointer]:
+                - /url: /orders
+                - img [ref=e725]
+                - text: Orders
+          - generic [ref=e729]: Version 1.1.0 EPD Commerce
+          - img "arrow icon" [ref=e730]
+        - generic [ref=e733]:
+          - banner [ref=e734]:
+            - heading "Add product" [level=1] [ref=e736]
+            - generic [ref=e738]:
+              - button "Cancel" [ref=e739] [cursor=pointer]
+              - button "Add product" [disabled] [ref=e740]
+          - form [ref=e741]:
+            - generic [ref=e742]:
+              - heading "General" [level=2] [ref=e743]
+              - generic [ref=e745]:
+                - generic: Product name *
+                - textbox [ref=e746]
+              - generic [ref=e747]:
+                - generic [ref=e748]:
+                  - generic: SKU *
+                  - textbox [ref=e749]
+                - generic [ref=e750]: Can't be changed once created
+              - generic [ref=e752]:
+                - generic: Description *
+                - textbox [ref=e753]
+              - generic [ref=e754]:
+                - generic [ref=e755]:
+                  - generic [ref=e756]:
+                    - generic: Currency *
+                    - combobox [ref=e757] [cursor=pointer]:
+                      - generic: USD
+                      - generic:
+                        - img
+                  - combobox [ref=e758]
+                - generic [ref=e760]:
+                  - generic: Price *
+                  - textbox [ref=e761]
+              - generic [ref=e763]:
+                - checkbox "Requires shipping" [ref=e764] [cursor=pointer]
+                - checkbox
+                - generic [ref=e765]: Requires shipping
+            - generic [ref=e766]:
+              - heading "Upload images" [level=2] [ref=e767]
+              - generic [ref=e769]:
+                - img "Empty state image" [ref=e771]
+                - button "Add image" [ref=e772] [cursor=pointer]:
+                  - img [ref=e773]
+            - generic [ref=e776]:
+              - img [ref=e777]
+              - heading "Sell through ChatGPT" [level=2] [ref=e780]
+              - generic [ref=e782] [cursor=pointer]:
+                - checkbox
+    - button "AI Analytics Assistant" [ref=e786] [cursor=pointer]:
+      - img [ref=e787]
+    - generic [ref=e792]:
+      - generic [ref=e793]:
+        - heading "AI Analytics Assistant" [level=5] [ref=e794]
+        - generic [ref=e795]:
+          - button "Chat History" [ref=e796] [cursor=pointer]:
+            - img [ref=e797]
+          - button "New Chat" [ref=e799] [cursor=pointer]:
+            - img [ref=e800]
+        - button [ref=e802] [cursor=pointer]:
+          - img [ref=e803]
+      - generic [ref=e806]:
+        - generic [ref=e808]:
+          - heading "Ask me anything about your business data" [level=4] [ref=e809]
+          - generic [ref=e810]:
+            - button "Show me daily revenue for the last 30 days" [ref=e811] [cursor=pointer]
+            - button "Show me my top 10 customers by spending" [ref=e812] [cursor=pointer]
+            - button "Show me subscription breakdown by status" [ref=e813] [cursor=pointer]
+            - button "Show me my best-selling products" [ref=e814] [cursor=pointer]
+            - button "Show me daily transaction volume this month" [ref=e815] [cursor=pointer]
+            - button "Show me revenue by order type" [ref=e816] [cursor=pointer]
+        - generic [ref=e817]:
+          - textbox "Ask about your data..." [ref=e818]
+          - button "Send" [disabled] [ref=e819]:
+            - img [ref=e820]
+  - alert [ref=e8]: Add Product | EPD Commerce

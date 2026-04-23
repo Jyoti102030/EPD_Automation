@@ -1,0 +1,53 @@
+------WebKitFormBoundaryPAiIljkfJArRLnM9
+Content-Disposition: form-data; name="name"
+
+Test Network Product 123
+------WebKitFormBoundaryPAiIljkfJArRLnM9
+Content-Disposition: form-data; name="price"
+
+9.99
+------WebKitFormBoundaryPAiIljkfJArRLnM9
+Content-Disposition: form-data; name="uniqueIdentifier"
+
+test_network_product
+------WebKitFormBoundaryPAiIljkfJArRLnM9
+Content-Disposition: form-data; name="productDescription"
+
+Test description for network monitoring
+------WebKitFormBoundaryPAiIljkfJArRLnM9
+Content-Disposition: form-data; name="requiresShipping"
+
+false
+------WebKitFormBoundaryPAiIljkfJArRLnM9
+Content-Disposition: form-data; name="currency"
+
+USD
+------WebKitFormBoundaryPAiIljkfJArRLnM9
+Content-Disposition: form-data; name="availableForProductFeed"
+
+false
+------WebKitFormBoundaryPAiIljkfJArRLnM9
+Content-Disposition: form-data; name="category"
+
+
+------WebKitFormBoundaryPAiIljkfJArRLnM9
+Content-Disposition: form-data; name="material"
+
+
+------WebKitFormBoundaryPAiIljkfJArRLnM9
+Content-Disposition: form-data; name="weight"
+
+
+------WebKitFormBoundaryPAiIljkfJArRLnM9
+Content-Disposition: form-data; name="brand"
+
+
+------WebKitFormBoundaryPAiIljkfJArRLnM9
+Content-Disposition: form-data; name="returnWindow"
+
+30
+------WebKitFormBoundaryPAiIljkfJArRLnM9
+Content-Disposition: form-data; name="existFiles"
+
+[]
+------WebKitFormBoundaryPAiIljkfJArRLnM9--

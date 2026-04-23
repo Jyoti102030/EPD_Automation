@@ -1,0 +1,17 @@
+{
+  "name": "epd-playwright-tests",
+  "version": "1.0.0",
+  "description": "Playwright automation suite for EPD Commerce",
+  "scripts": {
+    "test": "npx playwright test",
+    "test:headed": "npx playwright test --headed",
+    "test:auth": "npx playwright test tests/auth/login.spec.js",
+    "test:setup": "npx playwright test tests/auth/login.setup.js",
+    "test:debug": "npx playwright test --debug",
+    "report": "npx playwright show-report",
+    "codegen": "npx playwright codegen https://staging.epd.com"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.59.1"
+  }
+}

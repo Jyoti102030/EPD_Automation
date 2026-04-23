@@ -1,0 +1,32 @@
+{
+  "validProduct": {
+    "name": "Playwright Auto Product",
+    "sku": "pw-auto-prod",
+    "description": "Created by Playwright automation suite for QA testing",
+    "price": "49.99",
+    "currency": "USD",
+    "requiresShipping": false
+  },
+  "shippableProduct": {
+    "name": "Playwright Shippable Product",
+    "sku": "pw-ship-prod",
+    "description": "Physical product requiring shipment — created by Playwright automation",
+    "price": "129.00",
+    "currency": "USD",
+    "requiresShipping": true
+  },
+  "mockUrlProduct": {
+    "sourceUrl": "https://example.com/product/awesome-widget",
+    "name": "Awesome Widget (from URL)",
+    "description": "High-quality widget imported via URL scraping",
+    "price": "79.99",
+    "currency": "USD",
+    "sku": "mock-url-widget-001"
+  },
+  "invalidUrl": "not-a-valid-url",
+  "emptyProduct": {
+    "name": "",
+    "description": "",
+    "price": ""
+  }
+}

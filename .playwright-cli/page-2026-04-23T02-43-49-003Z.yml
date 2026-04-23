@@ -1,0 +1,13 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e4]:
+    - img "Left decorative rectangles"
+    - img "Right decorative rectangles"
+    - banner [ref=e5]:
+      - img "EPD Commerce Logo" [ref=e6]
+    - main [ref=e7]:
+      - img [ref=e52]
+    - contentinfo [ref=e29]:
+      - link "Privacy Policy" [ref=e30] [cursor=pointer]:
+        - /url: https://epd.com/privacy
+      - generic [ref=e31]: Copyright © 2026 EPD Commerce. All Rights Reserved.
+  - alert [ref=e32]

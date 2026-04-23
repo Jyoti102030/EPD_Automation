@@ -1,0 +1,123 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e3]:
+    - generic [ref=e446]:
+      - generic [ref=e447]:
+        - img [ref=e449]
+        - generic [ref=e452]: Displayed data may include sample data. No real transactions will be processed.
+      - generic [ref=e453]:
+        - generic [ref=e454]:
+          - generic [ref=e455]:
+            - img "EPD Commerce Logo" [ref=e457]
+            - link "Easy charge" [ref=e458] [cursor=pointer]:
+              - /url: /easy-charge
+              - img [ref=e460]
+              - text: Easy charge
+            - generic [ref=e466]:
+              - link "Dashboard" [ref=e467] [cursor=pointer]:
+                - /url: /dashboard
+                - img [ref=e469]
+                - text: Dashboard
+              - link "Products" [ref=e471] [cursor=pointer]:
+                - /url: /products
+                - img [ref=e473]
+                - text: Products
+              - generic [ref=e476]:
+                - link "Subscriptions" [ref=e477] [cursor=pointer]:
+                  - /url: /subscriptions
+                  - img [ref=e479]
+                  - text: Subscriptions
+                - button "Toggle subscriptions menu" [ref=e481] [cursor=pointer]:
+                  - img [ref=e482]
+              - link "Customers" [ref=e485] [cursor=pointer]:
+                - /url: /customers
+                - img [ref=e487]
+                - text: Customers
+              - link "Orders" [ref=e489] [cursor=pointer]:
+                - /url: /orders
+                - img [ref=e491]
+                - text: Orders
+          - generic [ref=e495]: Version 1.1.0 EPD Commerce
+          - img "arrow icon" [ref=e496]
+        - generic [ref=e497]:
+          - generic [ref=e498]:
+            - banner [ref=e499]:
+              - generic [ref=e500]:
+                - generic [ref=e510]:
+                  - img [ref=e512]
+                  - generic [ref=e514]:
+                    - combobox [ref=e516]
+                    - generic: Search here...
+                - generic [ref=e517]:
+                  - button [ref=e518] [cursor=pointer]:
+                    - img [ref=e519]
+                  - generic [ref=e524] [cursor=pointer]: D
+            - generic [ref=e529]:
+              - generic [ref=e530]:
+                - generic [ref=e531]:
+                  - generic [ref=e532]:
+                    - img [ref=e533]
+                    - generic [ref=e536]: Onboarding
+                    - generic [ref=e537]: 1/4 steps
+                  - button "Close onboarding" [ref=e538] [cursor=pointer]:
+                    - img [ref=e539]
+                - paragraph [ref=e542]: To help you get started smoothly, we recommend beginning with this checklist
+              - generic [ref=e543]:
+                - generic [ref=e544]:
+                  - button "Products Import" [ref=e545] [cursor=pointer]:
+                    - generic [ref=e546]:
+                      - img [ref=e548]
+                      - generic [ref=e550]: Products Import
+                    - img [ref=e553]
+                  - generic [ref=e557]:
+                    - paragraph [ref=e558]: We can import products from your website. See how it works.
+                    - button "Start import" [ref=e560] [cursor=pointer]
+                - button "Discover Easy Charge" [ref=e562] [cursor=pointer]:
+                  - generic [ref=e563]:
+                    - img [ref=e565]
+                    - generic [ref=e567]: Discover Easy Charge
+                  - img [ref=e570]
+                - button "Explore Checkout Experience" [ref=e574] [cursor=pointer]:
+                  - generic [ref=e575]:
+                    - img [ref=e577]
+                    - generic [ref=e579]: Explore Checkout Experience
+                  - img [ref=e582]
+                - button "Monitor Your Growth" [ref=e586] [cursor=pointer]:
+                  - generic [ref=e587]:
+                    - img [ref=e589]
+                    - generic [ref=e591]: Monitor Your Growth
+                  - img [ref=e594]
+          - generic [ref=e598]:
+            - heading "Login & Security" [level=1] [ref=e600]
+            - generic [ref=e602]:
+              - heading "Passkey Management" [level=2] [ref=e603]
+              - button "+ Add passkey" [ref=e604] [cursor=pointer]:
+                - generic [ref=e605]:
+                  - generic [ref=e606]: +
+                  - text: Add passkey
+    - button "AI Analytics Assistant" [ref=e608] [cursor=pointer]:
+      - img [ref=e609]
+    - generic [ref=e614]:
+      - generic [ref=e615]:
+        - heading "AI Analytics Assistant" [level=5] [ref=e616]
+        - generic [ref=e617]:
+          - button "Chat History" [ref=e618] [cursor=pointer]:
+            - img [ref=e619]
+          - button "New Chat" [ref=e621] [cursor=pointer]:
+            - img [ref=e622]
+        - button [ref=e624] [cursor=pointer]:
+          - img [ref=e625]
+      - generic [ref=e628]:
+        - generic [ref=e630]:
+          - heading "Ask me anything about your business data" [level=4] [ref=e631]
+          - generic [ref=e632]:
+            - button "Show me daily revenue for the last 30 days" [ref=e633] [cursor=pointer]
+            - button "Show me my top 10 customers by spending" [ref=e634] [cursor=pointer]
+            - button "Show me subscription breakdown by status" [ref=e635] [cursor=pointer]
+            - button "Show me my best-selling products" [ref=e636] [cursor=pointer]
+            - button "Show me daily transaction volume this month" [ref=e637] [cursor=pointer]
+            - button "Show me revenue by order type" [ref=e638] [cursor=pointer]
+        - generic [ref=e639]:
+          - textbox "Ask about your data..." [ref=e640]
+          - button "Send" [disabled] [ref=e641]:
+            - img [ref=e642]
+  - alert [ref=e420]: Login & Security | EPD Commerce

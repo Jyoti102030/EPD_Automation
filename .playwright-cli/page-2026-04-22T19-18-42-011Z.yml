@@ -1,0 +1,144 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e3]:
+    - generic [ref=e1060]:
+      - generic [ref=e1061]:
+        - img [ref=e1063]
+        - generic [ref=e1066]: Displayed data may include sample data. No real transactions will be processed.
+      - generic [ref=e1067]:
+        - generic [ref=e1068]:
+          - generic [ref=e1069]:
+            - img "EPD Commerce Logo" [ref=e1071]
+            - link "Easy charge" [ref=e1072] [cursor=pointer]:
+              - /url: /easy-charge
+              - img [ref=e1074]
+              - text: Easy charge
+            - generic [ref=e1080]:
+              - link "Dashboard" [ref=e1081] [cursor=pointer]:
+                - /url: /dashboard
+                - img [ref=e1083]
+                - text: Dashboard
+              - link "Products" [ref=e1085] [cursor=pointer]:
+                - /url: /products
+                - img [ref=e1087]
+                - text: Products
+              - generic [ref=e1090]:
+                - link "Subscriptions" [ref=e1091] [cursor=pointer]:
+                  - /url: /subscriptions
+                  - img [ref=e1093]
+                  - text: Subscriptions
+                - button "Toggle subscriptions menu" [ref=e1095] [cursor=pointer]:
+                  - img [ref=e1096]
+              - link "Customers" [ref=e1099] [cursor=pointer]:
+                - /url: /customers
+                - img [ref=e1101]
+                - text: Customers
+              - link "Orders" [ref=e1103] [cursor=pointer]:
+                - /url: /orders
+                - img [ref=e1105]
+                - text: Orders
+          - generic [ref=e1109]: Version 1.1.0 EPD Commerce
+          - img "arrow icon" [ref=e1110]
+        - generic [ref=e1111]:
+          - generic [ref=e1112]:
+            - banner [ref=e1113]:
+              - generic [ref=e1114]:
+                - generic [ref=e1124]:
+                  - img [ref=e1126]
+                  - generic [ref=e1128]:
+                    - combobox [ref=e1130]
+                    - generic: Search here...
+                - generic [ref=e1131]:
+                  - button [ref=e1132] [cursor=pointer]:
+                    - img [ref=e1133]
+                  - generic [ref=e1138] [cursor=pointer]: D
+            - button "Open onboarding checklist" [ref=e1140] [cursor=pointer]:
+              - img [ref=e1142]
+          - form [ref=e1402]:
+            - generic [ref=e1403]:
+              - generic [ref=e1404]:
+                - heading "Easy Charge" [level=1] [ref=e1405]
+                - generic [ref=e1406]:
+                  - generic [ref=e1407]: Customer
+                  - generic [ref=e1409]:
+                    - generic: Full Name *
+                    - combobox [ref=e1410]
+                    - generic:
+                      - img
+              - generic [ref=e1411]:
+                - generic [ref=e1412]: Amount / Product
+                - radiogroup [ref=e1415]:
+                  - generic [ref=e1416]:
+                    - radio "Custom Amount" [checked] [ref=e1417] [cursor=pointer]
+                    - radio [checked]
+                    - generic [ref=e1419] [cursor=pointer]: Custom Amount
+                  - generic [ref=e1420]:
+                    - radio "Sell Product(s)" [ref=e1421] [cursor=pointer]
+                    - radio
+                    - generic [ref=e1422] [cursor=pointer]: Sell Product(s)
+                  - generic [ref=e1423]:
+                    - radio "Sell Subscription" [ref=e1424] [cursor=pointer]
+                    - radio
+                    - generic [ref=e1425] [cursor=pointer]: Sell Subscription
+                - generic [ref=e1426]:
+                  - generic [ref=e1429]:
+                    - generic: Amount *
+                    - textbox "Set amount" [ref=e1430]
+                  - generic [ref=e1433]:
+                    - generic: Product name (optional)
+                    - combobox [ref=e1434]
+                    - generic:
+                      - img
+                  - generic [ref=e1437]:
+                    - checkbox "Add shipping details" [ref=e1438] [cursor=pointer]
+                    - checkbox
+                    - generic [ref=e1439]: Add shipping details
+            - generic [ref=e1441]:
+              - generic [ref=e1442]:
+                - heading "Customer" [level=5] [ref=e1444]
+                - paragraph [ref=e1445]: Not set
+              - separator [ref=e1446]
+              - generic [ref=e1447]:
+                - heading [level=5]
+                - paragraph [ref=e1448]: Not set
+              - generic [ref=e1449]:
+                - generic [ref=e1450]:
+                  - generic [ref=e1451]: Subtotal
+                  - generic [ref=e1452]: $0.00
+                - separator [ref=e1453]
+                - generic [ref=e1454]:
+                  - generic [ref=e1455]: Shipping Total
+                  - generic [ref=e1456]: $0.00
+              - generic [ref=e1457]:
+                - separator [ref=e1458]
+                - generic [ref=e1459]:
+                  - generic [ref=e1460]:
+                    - generic [ref=e1461]: Summary
+                    - generic [ref=e1462]: $0.00
+                  - button "Charge" [disabled] [ref=e1464]
+    - button "AI Analytics Assistant" [ref=e1211] [cursor=pointer]:
+      - img [ref=e1212]
+    - generic [ref=e1217]:
+      - generic [ref=e1218]:
+        - heading "AI Analytics Assistant" [level=5] [ref=e1219]
+        - generic [ref=e1220]:
+          - button "Chat History" [ref=e1221] [cursor=pointer]:
+            - img [ref=e1222]
+          - button "New Chat" [ref=e1224] [cursor=pointer]:
+            - img [ref=e1225]
+        - button [ref=e1227] [cursor=pointer]:
+          - img [ref=e1228]
+      - generic [ref=e1231]:
+        - generic [ref=e1233]:
+          - heading "Ask me anything about your business data" [level=4] [ref=e1234]
+          - generic [ref=e1235]:
+            - button "Show me daily revenue for the last 30 days" [ref=e1236] [cursor=pointer]
+            - button "Show me my top 10 customers by spending" [ref=e1237] [cursor=pointer]
+            - button "Show me subscription breakdown by status" [ref=e1238] [cursor=pointer]
+            - button "Show me my best-selling products" [ref=e1239] [cursor=pointer]
+            - button "Show me daily transaction volume this month" [ref=e1240] [cursor=pointer]
+            - button "Show me revenue by order type" [ref=e1241] [cursor=pointer]
+        - generic [ref=e1242]:
+          - textbox "Ask about your data..." [ref=e1243]
+          - button "Send" [disabled] [ref=e1244]:
+            - img [ref=e1245]
+  - alert [ref=e210]: Easy Charge | EPD Commerce

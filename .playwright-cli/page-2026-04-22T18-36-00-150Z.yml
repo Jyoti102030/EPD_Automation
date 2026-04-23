@@ -1,0 +1,468 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e3]:
+    - generic [ref=e946]:
+      - generic [ref=e947]:
+        - img [ref=e949]
+        - generic [ref=e952]: Displayed data may include sample data. No real transactions will be processed.
+      - generic [ref=e953]:
+        - generic [ref=e954]:
+          - generic [ref=e955]:
+            - img "EPD Commerce Logo" [ref=e957]
+            - link "Easy charge" [ref=e958] [cursor=pointer]:
+              - /url: /easy-charge
+              - img [ref=e960]
+              - text: Easy charge
+            - generic [ref=e966]:
+              - link "Dashboard" [ref=e967] [cursor=pointer]:
+                - /url: /dashboard
+                - img [ref=e969]
+                - text: Dashboard
+              - link "Products" [ref=e971] [cursor=pointer]:
+                - /url: /products
+                - img [ref=e973]
+                - text: Products
+              - generic [ref=e976]:
+                - link "Subscriptions" [ref=e977] [cursor=pointer]:
+                  - /url: /subscriptions
+                  - img [ref=e979]
+                  - text: Subscriptions
+                - button "Toggle subscriptions menu" [ref=e981] [cursor=pointer]:
+                  - img [ref=e982]
+              - link "Customers" [ref=e985] [cursor=pointer]:
+                - /url: /customers
+                - img [ref=e987]
+                - text: Customers
+              - link "Orders" [ref=e989] [cursor=pointer]:
+                - /url: /orders
+                - img [ref=e991]
+                - text: Orders
+          - generic [ref=e995]: Version 1.1.0 EPD Commerce
+          - img "arrow icon" [ref=e996]
+        - generic [ref=e997]:
+          - generic [ref=e998]:
+            - banner [ref=e999]:
+              - generic [ref=e1000]:
+                - generic [ref=e1010]:
+                  - img [ref=e1012]
+                  - generic [ref=e1014]:
+                    - combobox [ref=e1016]
+                    - generic: Search here...
+                - generic [ref=e1017]:
+                  - button [ref=e1018] [cursor=pointer]:
+                    - img [ref=e1019]
+                  - generic [ref=e1024] [cursor=pointer]: D
+            - generic [ref=e1029]:
+              - generic [ref=e1030]:
+                - generic [ref=e1031]:
+                  - generic [ref=e1032]:
+                    - img [ref=e1033]
+                    - generic [ref=e1036]: Onboarding
+                    - generic [ref=e1037]: 1/4 steps
+                  - button "Close onboarding" [ref=e1038] [cursor=pointer]:
+                    - img [ref=e1039]
+                - paragraph [ref=e1042]: To help you get started smoothly, we recommend beginning with this checklist
+              - generic [ref=e1043]:
+                - generic [ref=e1044]:
+                  - button "Products Import" [ref=e1045] [cursor=pointer]:
+                    - generic [ref=e1046]:
+                      - img [ref=e1048]
+                      - generic [ref=e1050]: Products Import
+                    - img [ref=e1053]
+                  - generic [ref=e1057]:
+                    - paragraph [ref=e1058]: We can import products from your website. See how it works.
+                    - button "Start import" [ref=e1060] [cursor=pointer]
+                - button "Discover Easy Charge" [ref=e1062] [cursor=pointer]:
+                  - generic [ref=e1063]:
+                    - img [ref=e1065]
+                    - generic [ref=e1067]: Discover Easy Charge
+                  - img [ref=e1070]
+                - button "Explore Checkout Experience" [ref=e1074] [cursor=pointer]:
+                  - generic [ref=e1075]:
+                    - img [ref=e1077]
+                    - generic [ref=e1079]: Explore Checkout Experience
+                  - img [ref=e1082]
+                - button "Monitor Your Growth" [ref=e1086] [cursor=pointer]:
+                  - generic [ref=e1087]:
+                    - img [ref=e1089]
+                    - generic [ref=e1091]: Monitor Your Growth
+                  - img [ref=e1094]
+          - generic [ref=e1098]:
+            - generic [ref=e1099]:
+              - heading "Customers" [level=1] [ref=e1101]
+              - generic [ref=e1102]:
+                - button "Invite customer" [ref=e1103] [cursor=pointer]:
+                  - generic [ref=e1104]:
+                    - img [ref=e1106]
+                    - text: Invite customer
+                - button "Add customer" [ref=e1109] [cursor=pointer]:
+                  - generic [ref=e1110]:
+                    - img [ref=e1112]
+                    - text: Add customer
+            - table [ref=e1119]:
+              - rowgroup [ref=e1120]:
+                - row "Name Phone E-mail Subscriptions Total sales" [ref=e1121]:
+                  - columnheader "Name" [ref=e1122] [cursor=pointer]:
+                    - generic [ref=e1123]:
+                      - text: Name
+                      - img [ref=e1124]
+                  - columnheader "Phone" [ref=e1128]:
+                    - generic [ref=e1129]: Phone
+                  - columnheader "E-mail" [ref=e1130]:
+                    - generic [ref=e1131]: E-mail
+                  - columnheader "Subscriptions" [ref=e1132] [cursor=pointer]:
+                    - generic [ref=e1133]:
+                      - text: Subscriptions
+                      - img [ref=e1134]
+                  - columnheader "Total sales" [ref=e1138] [cursor=pointer]:
+                    - generic [ref=e1139]:
+                      - text: Total sales
+                      - img [ref=e1140]
+                  - columnheader [ref=e1144]
+              - rowgroup [ref=e1145]:
+                - row "P Playwright TestUser +1 (555) 123-4567 playwright.test.customer@example.com 0 $0.00" [ref=e1146] [cursor=pointer]:
+                  - cell "P Playwright TestUser" [ref=e1147]:
+                    - generic [ref=e1150]:
+                      - generic [ref=e1151]: P
+                      - generic [ref=e1152]: Playwright TestUser
+                  - cell "+1 (555) 123-4567" [ref=e1153]:
+                    - generic [ref=e1155]: +1 (555) 123-4567
+                  - cell "playwright.test.customer@example.com" [ref=e1156]:
+                    - generic [ref=e1159]: playwright.test.customer@example.com
+                  - cell "0" [ref=e1160]:
+                    - generic [ref=e1162]: "0"
+                  - cell "$0.00" [ref=e1163]:
+                    - generic [ref=e1166]: $0.00
+                  - cell [ref=e1167]:
+                    - button [ref=e1170]:
+                      - img [ref=e1171]
+                - row "P Pamela Harris +1 (505) 602-1796 p.harris@pamelalawalbuq.com 0 $743.64" [ref=e1174] [cursor=pointer]:
+                  - cell "P Pamela Harris" [ref=e1175]:
+                    - generic [ref=e1178]:
+                      - generic [ref=e1179]: P
+                      - generic [ref=e1180]: Pamela Harris
+                  - cell "+1 (505) 602-1796" [ref=e1181]:
+                    - generic [ref=e1183]: +1 (505) 602-1796
+                  - cell "p.harris@pamelalawalbuq.com" [ref=e1184]:
+                    - generic [ref=e1187]: p.harris@pamelalawalbuq.com
+                  - cell "0" [ref=e1188]:
+                    - generic [ref=e1190]: "0"
+                  - cell "$743.64" [ref=e1191]:
+                    - generic [ref=e1194]: $743.64
+                  - cell [ref=e1195]:
+                    - button [ref=e1198]:
+                      - img [ref=e1199]
+                - row "D Doctor Delcavoli +1 (505) 591-9685 dr.delcavoli@unmhealth.org 0 $858.49" [ref=e1202] [cursor=pointer]:
+                  - cell "D Doctor Delcavoli" [ref=e1203]:
+                    - generic [ref=e1206]:
+                      - generic [ref=e1207]: D
+                      - generic [ref=e1208]: Doctor Delcavoli
+                  - cell "+1 (505) 591-9685" [ref=e1209]:
+                    - generic [ref=e1211]: +1 (505) 591-9685
+                  - cell "dr.delcavoli@unmhealth.org" [ref=e1212]:
+                    - generic [ref=e1215]: dr.delcavoli@unmhealth.org
+                  - cell "0" [ref=e1216]:
+                    - generic [ref=e1218]: "0"
+                  - cell "$858.49" [ref=e1219]:
+                    - generic [ref=e1222]: $858.49
+                  - cell [ref=e1223]:
+                    - button [ref=e1226]:
+                      - img [ref=e1227]
+                - row "C Carmen Molina +1 (505) 489-8574 c.molina@jpwynne.edu 0 $424.11" [ref=e1230] [cursor=pointer]:
+                  - cell "C Carmen Molina" [ref=e1231]:
+                    - generic [ref=e1234]:
+                      - generic [ref=e1235]: C
+                      - generic [ref=e1236]: Carmen Molina
+                  - cell "+1 (505) 489-8574" [ref=e1237]:
+                    - generic [ref=e1239]: +1 (505) 489-8574
+                  - cell "c.molina@jpwynne.edu" [ref=e1240]:
+                    - generic [ref=e1243]: c.molina@jpwynne.edu
+                  - cell "0" [ref=e1244]:
+                    - generic [ref=e1246]: "0"
+                  - cell "$424.11" [ref=e1247]:
+                    - generic [ref=e1250]: $424.11
+                  - cell [ref=e1251]:
+                    - button [ref=e1254]:
+                      - img [ref=e1255]
+                - row "G Gaff Montoya +1 (525) 378-7463 gaff@carteleladio.mx 0 $794.94" [ref=e1258] [cursor=pointer]:
+                  - cell "G Gaff Montoya" [ref=e1259]:
+                    - generic [ref=e1262]:
+                      - generic [ref=e1263]: G
+                      - generic [ref=e1264]: Gaff Montoya
+                  - cell "+1 (525) 378-7463" [ref=e1265]:
+                    - generic [ref=e1267]: +1 (525) 378-7463
+                  - cell "gaff@carteleladio.mx" [ref=e1268]:
+                    - generic [ref=e1271]: gaff@carteleladio.mx
+                  - cell "0" [ref=e1272]:
+                    - generic [ref=e1274]: "0"
+                  - cell "$794.94" [ref=e1275]:
+                    - generic [ref=e1278]: $794.94
+                  - cell [ref=e1279]:
+                    - button [ref=e1282]:
+                      - img [ref=e1283]
+                - row "J Juan Bolsa +1 (525) 267-6352 j.bolsa@carteleladio.mx 0 $626.17" [ref=e1286] [cursor=pointer]:
+                  - cell "J Juan Bolsa" [ref=e1287]:
+                    - generic [ref=e1290]:
+                      - generic [ref=e1291]: J
+                      - generic [ref=e1292]: Juan Bolsa
+                  - cell "+1 (525) 267-6352" [ref=e1293]:
+                    - generic [ref=e1295]: +1 (525) 267-6352
+                  - cell "j.bolsa@carteleladio.mx" [ref=e1296]:
+                    - generic [ref=e1299]: j.bolsa@carteleladio.mx
+                  - cell "0" [ref=e1300]:
+                    - generic [ref=e1302]: "0"
+                  - cell "$626.17" [ref=e1303]:
+                    - generic [ref=e1306]: $626.17
+                  - cell [ref=e1307]:
+                    - button [ref=e1310]:
+                      - img [ref=e1311]
+                - row "D Don Eladio Vuente +1 (525) 156-5241 don.eladio@carteleladio.mx 0 $437.05" [ref=e1314] [cursor=pointer]:
+                  - cell "D Don Eladio Vuente" [ref=e1315]:
+                    - generic [ref=e1318]:
+                      - generic [ref=e1319]: D
+                      - generic [ref=e1320]: Don Eladio Vuente
+                  - cell "+1 (525) 156-5241" [ref=e1321]:
+                    - generic [ref=e1323]: +1 (525) 156-5241
+                  - cell "don.eladio@carteleladio.mx" [ref=e1324]:
+                    - generic [ref=e1327]: don.eladio@carteleladio.mx
+                  - cell "0" [ref=e1328]:
+                    - generic [ref=e1330]: "0"
+                  - cell "$437.05" [ref=e1331]:
+                    - generic [ref=e1334]: $437.05
+                  - cell [ref=e1335]:
+                    - button [ref=e1338]:
+                      - img [ref=e1339]
+                - row "G Gretchen Schwartz +1 (505) 945-4139 g.schwartz@graymatter.com 0 $482.93" [ref=e1342] [cursor=pointer]:
+                  - cell "G Gretchen Schwartz" [ref=e1343]:
+                    - generic [ref=e1346]:
+                      - generic [ref=e1347]: G
+                      - generic [ref=e1348]: Gretchen Schwartz
+                  - cell "+1 (505) 945-4139" [ref=e1349]:
+                    - generic [ref=e1351]: +1 (505) 945-4139
+                  - cell "g.schwartz@graymatter.com" [ref=e1352]:
+                    - generic [ref=e1355]: g.schwartz@graymatter.com
+                  - cell "0" [ref=e1356]:
+                    - generic [ref=e1358]: "0"
+                  - cell "$482.93" [ref=e1359]:
+                    - generic [ref=e1362]: $482.93
+                  - cell [ref=e1363]:
+                    - button [ref=e1366]:
+                      - img [ref=e1367]
+                - row "E Elliot Schwartz +1 (505) 834-3028 e.schwartz@graymatter.com 0 $1,544.59" [ref=e1370] [cursor=pointer]:
+                  - cell "E Elliot Schwartz" [ref=e1371]:
+                    - generic [ref=e1374]:
+                      - generic [ref=e1375]: E
+                      - generic [ref=e1376]: Elliot Schwartz
+                  - cell "+1 (505) 834-3028" [ref=e1377]:
+                    - generic [ref=e1379]: +1 (505) 834-3028
+                  - cell "e.schwartz@graymatter.com" [ref=e1380]:
+                    - generic [ref=e1383]: e.schwartz@graymatter.com
+                  - cell "0" [ref=e1384]:
+                    - generic [ref=e1386]: "0"
+                  - cell "$1,544.59" [ref=e1387]:
+                    - generic [ref=e1390]: $1,544.59
+                  - cell [ref=e1391]:
+                    - button [ref=e1394]:
+                      - img [ref=e1395]
+                - row "T Ted Beneke +1 (505) 723-2917 ted.beneke@benekefab.com 0 $2,012.08" [ref=e1398] [cursor=pointer]:
+                  - cell "T Ted Beneke" [ref=e1399]:
+                    - generic [ref=e1402]:
+                      - generic [ref=e1403]: T
+                      - generic [ref=e1404]: Ted Beneke
+                  - cell "+1 (505) 723-2917" [ref=e1405]:
+                    - generic [ref=e1407]: +1 (505) 723-2917
+                  - cell "ted.beneke@benekefab.com" [ref=e1408]:
+                    - generic [ref=e1411]: ted.beneke@benekefab.com
+                  - cell "0" [ref=e1412]:
+                    - generic [ref=e1414]: "0"
+                  - cell "$2,012.08" [ref=e1415]:
+                    - generic [ref=e1418]: $2,012.08
+                  - cell [ref=e1419]:
+                    - button [ref=e1422]:
+                      - img [ref=e1423]
+                - row "B Bogdan Wolynetz +1 (505) 612-1806 bogdan@bogdanscarwash.com 0 $840.36" [ref=e1426] [cursor=pointer]:
+                  - cell "B Bogdan Wolynetz" [ref=e1427]:
+                    - generic [ref=e1430]:
+                      - generic [ref=e1431]: B
+                      - generic [ref=e1432]: Bogdan Wolynetz
+                  - cell "+1 (505) 612-1806" [ref=e1433]:
+                    - generic [ref=e1435]: +1 (505) 612-1806
+                  - cell "bogdan@bogdanscarwash.com" [ref=e1436]:
+                    - generic [ref=e1439]: bogdan@bogdanscarwash.com
+                  - cell "0" [ref=e1440]:
+                    - generic [ref=e1442]: "0"
+                  - cell "$840.36" [ref=e1443]:
+                    - generic [ref=e1446]: $840.36
+                  - cell [ref=e1447]:
+                    - button [ref=e1450]:
+                      - img [ref=e1451]
+                - row "K Kenny Welker +1 (505) 501-9795 kenny@welkergang.net 0 $1,329.39" [ref=e1454] [cursor=pointer]:
+                  - cell "K Kenny Welker" [ref=e1455]:
+                    - generic [ref=e1458]:
+                      - generic [ref=e1459]: K
+                      - generic [ref=e1460]: Kenny Welker
+                  - cell "+1 (505) 501-9795" [ref=e1461]:
+                    - generic [ref=e1463]: +1 (505) 501-9795
+                  - cell "kenny@welkergang.net" [ref=e1464]:
+                    - generic [ref=e1467]: kenny@welkergang.net
+                  - cell "0" [ref=e1468]:
+                    - generic [ref=e1470]: "0"
+                  - cell "$1,329.39" [ref=e1471]:
+                    - generic [ref=e1474]: $1,329.39
+                  - cell [ref=e1475]:
+                    - button [ref=e1478]:
+                      - img [ref=e1479]
+                - row "J Jack Welker +1 (505) 499-8684 j.welker@welkergang.net 0 $1,449.03" [ref=e1482] [cursor=pointer]:
+                  - cell "J Jack Welker" [ref=e1483]:
+                    - generic [ref=e1486]:
+                      - generic [ref=e1487]: J
+                      - generic [ref=e1488]: Jack Welker
+                  - cell "+1 (505) 499-8684" [ref=e1489]:
+                    - generic [ref=e1491]: +1 (505) 499-8684
+                  - cell "j.welker@welkergang.net" [ref=e1492]:
+                    - generic [ref=e1495]: j.welker@welkergang.net
+                  - cell "0" [ref=e1496]:
+                    - generic [ref=e1498]: "0"
+                  - cell "$1,449.03" [ref=e1499]:
+                    - generic [ref=e1502]: $1,449.03
+                  - cell [ref=e1503]:
+                    - button [ref=e1506]:
+                      - img [ref=e1507]
+                - row "T Todd Alquist +1 (505) 388-7573 t.alquist@vamonospest.com 0 $315.41" [ref=e1510] [cursor=pointer]:
+                  - cell "T Todd Alquist" [ref=e1511]:
+                    - generic [ref=e1514]:
+                      - generic [ref=e1515]: T
+                      - generic [ref=e1516]: Todd Alquist
+                  - cell "+1 (505) 388-7573" [ref=e1517]:
+                    - generic [ref=e1519]: +1 (505) 388-7573
+                  - cell "t.alquist@vamonospest.com" [ref=e1520]:
+                    - generic [ref=e1523]: t.alquist@vamonospest.com
+                  - cell "0" [ref=e1524]:
+                    - generic [ref=e1526]: "0"
+                  - cell "$315.41" [ref=e1527]:
+                    - generic [ref=e1530]: $315.41
+                  - cell [ref=e1531]:
+                    - button [ref=e1534]:
+                      - img [ref=e1535]
+                - row "L Lydia Rodarte-Quayle +1 (505) 277-6462 l.rodartequayle@madrigal-electromotive.de 0 $992.46" [ref=e1538] [cursor=pointer]:
+                  - cell "L Lydia Rodarte-Quayle" [ref=e1539]:
+                    - generic [ref=e1542]:
+                      - generic [ref=e1543]: L
+                      - generic [ref=e1544]: Lydia Rodarte-Quayle
+                  - cell "+1 (505) 277-6462" [ref=e1545]:
+                    - generic [ref=e1547]: +1 (505) 277-6462
+                  - cell "l.rodartequayle@madrigal-electromotive.de" [ref=e1548]:
+                    - generic [ref=e1551]: l.rodartequayle@madrigal-electromotive.de
+                  - cell "0" [ref=e1552]:
+                    - generic [ref=e1554]: "0"
+                  - cell "$992.46" [ref=e1555]:
+                    - generic [ref=e1558]: $992.46
+                  - cell [ref=e1559]:
+                    - button [ref=e1562]:
+                      - img [ref=e1563]
+                - row "N No-Doze Ramirez +1 (505) 166-5351 nodoze@salamancacartel.mx 0 $28.63" [ref=e1566] [cursor=pointer]:
+                  - cell "N No-Doze Ramirez" [ref=e1567]:
+                    - generic [ref=e1570]:
+                      - generic [ref=e1571]: "N"
+                      - generic [ref=e1572]: No-Doze Ramirez
+                  - cell "+1 (505) 166-5351" [ref=e1573]:
+                    - generic [ref=e1575]: +1 (505) 166-5351
+                  - cell "nodoze@salamancacartel.mx" [ref=e1576]:
+                    - generic [ref=e1579]: nodoze@salamancacartel.mx
+                  - cell "0" [ref=e1580]:
+                    - generic [ref=e1582]: "0"
+                  - cell "$28.63" [ref=e1583]:
+                    - generic [ref=e1586]: $28.63
+                  - cell [ref=e1587]:
+                    - button [ref=e1590]:
+                      - img [ref=e1591]
+                - row "G Gonzo Reyes +1 (505) 955-4249 gonzo@salamancacartel.mx 0 $1,367.68" [ref=e1594] [cursor=pointer]:
+                  - cell "G Gonzo Reyes" [ref=e1595]:
+                    - generic [ref=e1598]:
+                      - generic [ref=e1599]: G
+                      - generic [ref=e1600]: Gonzo Reyes
+                  - cell "+1 (505) 955-4249" [ref=e1601]:
+                    - generic [ref=e1603]: +1 (505) 955-4249
+                  - cell "gonzo@salamancacartel.mx" [ref=e1604]:
+                    - generic [ref=e1607]: gonzo@salamancacartel.mx
+                  - cell "0" [ref=e1608]:
+                    - generic [ref=e1610]: "0"
+                  - cell "$1,367.68" [ref=e1611]:
+                    - generic [ref=e1614]: $1,367.68
+                  - cell [ref=e1615]:
+                    - button [ref=e1618]:
+                      - img [ref=e1619]
+                - row "L Leonel Salamanca +1 (505) 844-3138 leonel.salamanca@salamancacartel.mx 0 $3,825.45" [ref=e1622] [cursor=pointer]:
+                  - cell "L Leonel Salamanca" [ref=e1623]:
+                    - generic [ref=e1626]:
+                      - generic [ref=e1627]: L
+                      - generic [ref=e1628]: Leonel Salamanca
+                  - cell "+1 (505) 844-3138" [ref=e1629]:
+                    - generic [ref=e1631]: +1 (505) 844-3138
+                  - cell "leonel.salamanca@salamancacartel.mx" [ref=e1632]:
+                    - generic [ref=e1635]: leonel.salamanca@salamancacartel.mx
+                  - cell "0" [ref=e1636]:
+                    - generic [ref=e1638]: "0"
+                  - cell "$3,825.45" [ref=e1639]:
+                    - generic [ref=e1642]: $3,825.45
+                  - cell [ref=e1643]:
+                    - button [ref=e1646]:
+                      - img [ref=e1647]
+                - row "M Marco Salamanca +1 (505) 733-2027 marco.salamanca@salamancacartel.mx 0 $1,643.61" [ref=e1650] [cursor=pointer]:
+                  - cell "M Marco Salamanca" [ref=e1651]:
+                    - generic [ref=e1654]:
+                      - generic [ref=e1655]: M
+                      - generic [ref=e1656]: Marco Salamanca
+                  - cell "+1 (505) 733-2027" [ref=e1657]:
+                    - generic [ref=e1659]: +1 (505) 733-2027
+                  - cell "marco.salamanca@salamancacartel.mx" [ref=e1660]:
+                    - generic [ref=e1663]: marco.salamanca@salamancacartel.mx
+                  - cell "0" [ref=e1664]:
+                    - generic [ref=e1666]: "0"
+                  - cell "$1,643.61" [ref=e1667]:
+                    - generic [ref=e1670]: $1,643.61
+                  - cell [ref=e1671]:
+                    - button [ref=e1674]:
+                      - img [ref=e1675]
+                - row "H Hector Salamanca +1 (505) 622-1916 hector.salamanca@casatranquila.org 0 $500.85" [ref=e1678] [cursor=pointer]:
+                  - cell "H Hector Salamanca" [ref=e1679]:
+                    - generic [ref=e1682]:
+                      - generic [ref=e1683]: H
+                      - generic [ref=e1684]: Hector Salamanca
+                  - cell "+1 (505) 622-1916" [ref=e1685]:
+                    - generic [ref=e1687]: +1 (505) 622-1916
+                  - cell "hector.salamanca@casatranquila.org" [ref=e1688]:
+                    - generic [ref=e1691]: hector.salamanca@casatranquila.org
+                  - cell "0" [ref=e1692]:
+                    - generic [ref=e1694]: "0"
+                  - cell "$500.85" [ref=e1695]:
+                    - generic [ref=e1698]: $500.85
+                  - cell [ref=e1699]:
+                    - button [ref=e1702]:
+                      - img [ref=e1703]
+    - button "AI Analytics Assistant" [ref=e1707] [cursor=pointer]:
+      - img [ref=e1708]
+    - generic [ref=e1713]:
+      - generic [ref=e1714]:
+        - heading "AI Analytics Assistant" [level=5] [ref=e1715]
+        - generic [ref=e1716]:
+          - button "Chat History" [ref=e1717] [cursor=pointer]:
+            - img [ref=e1718]
+          - button "New Chat" [ref=e1720] [cursor=pointer]:
+            - img [ref=e1721]
+        - button [ref=e1723] [cursor=pointer]:
+          - img [ref=e1724]
+      - generic [ref=e1727]:
+        - generic [ref=e1729]:
+          - heading "Ask me anything about your business data" [level=4] [ref=e1730]
+          - generic [ref=e1731]:
+            - button "Show me daily revenue for the last 30 days" [ref=e1732] [cursor=pointer]
+            - button "Show me my top 10 customers by spending" [ref=e1733] [cursor=pointer]
+            - button "Show me subscription breakdown by status" [ref=e1734] [cursor=pointer]
+            - button "Show me my best-selling products" [ref=e1735] [cursor=pointer]
+            - button "Show me daily transaction volume this month" [ref=e1736] [cursor=pointer]
+            - button "Show me revenue by order type" [ref=e1737] [cursor=pointer]
+        - generic [ref=e1738]:
+          - textbox "Ask about your data..." [ref=e1739]
+          - button "Send" [disabled] [ref=e1740]:
+            - img [ref=e1741]
+  - alert [ref=e805]: Customers | EPD Commerce

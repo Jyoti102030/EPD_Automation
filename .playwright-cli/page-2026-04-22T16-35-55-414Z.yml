@@ -1,0 +1,354 @@
+- generic [ref=e1]:
+  - generic [ref=e3]:
+    - generic [ref=e822]:
+      - generic [ref=e823]:
+        - img [ref=e825]
+        - generic [ref=e828]: Displayed data may include sample data. No real transactions will be processed.
+      - generic [ref=e829]:
+        - generic [ref=e830]:
+          - generic [ref=e831]:
+            - img "EPD Commerce Logo" [ref=e833]
+            - link "Easy charge" [ref=e834] [cursor=pointer]:
+              - /url: /easy-charge
+              - img [ref=e836]
+              - text: Easy charge
+            - generic [ref=e842]:
+              - link "Dashboard" [ref=e843] [cursor=pointer]:
+                - /url: /dashboard
+                - img [ref=e845]
+                - text: Dashboard
+              - link "Products" [ref=e847] [cursor=pointer]:
+                - /url: /products
+                - img [ref=e849]
+                - text: Products
+              - generic [ref=e852]:
+                - link "Subscriptions" [ref=e853] [cursor=pointer]:
+                  - /url: /subscriptions
+                  - img [ref=e855]
+                  - text: Subscriptions
+                - button "Toggle subscriptions menu" [ref=e857] [cursor=pointer]:
+                  - img [ref=e858]
+              - link "Customers" [ref=e861] [cursor=pointer]:
+                - /url: /customers
+                - img [ref=e863]
+                - text: Customers
+              - link "Orders" [ref=e865] [cursor=pointer]:
+                - /url: /orders
+                - img [ref=e867]
+                - text: Orders
+          - generic [ref=e871]: Version 1.1.0 EPD Commerce
+          - img "arrow icon" [ref=e872]
+        - generic [ref=e873]:
+          - generic [ref=e874]:
+            - banner [ref=e875]:
+              - generic [ref=e876]:
+                - generic [ref=e886]:
+                  - img [ref=e888]
+                  - generic [ref=e890]:
+                    - combobox [ref=e892]
+                    - generic: Search here...
+                - generic [ref=e893]:
+                  - button [ref=e894] [cursor=pointer]:
+                    - img [ref=e895]
+                  - generic [ref=e900] [cursor=pointer]: D
+            - generic [ref=e905]:
+              - generic [ref=e906]:
+                - generic [ref=e907]:
+                  - generic [ref=e908]:
+                    - img [ref=e909]
+                    - generic [ref=e912]: Onboarding
+                    - generic [ref=e913]: 1/4 steps
+                  - button "Close onboarding" [ref=e914] [cursor=pointer]:
+                    - img [ref=e915]
+                - paragraph [ref=e918]: To help you get started smoothly, we recommend beginning with this checklist
+              - generic [ref=e919]:
+                - generic [ref=e920]:
+                  - button "Products Import" [ref=e921] [cursor=pointer]:
+                    - generic [ref=e922]:
+                      - img [ref=e924]
+                      - generic [ref=e926]: Products Import
+                    - img [ref=e929]
+                  - generic [ref=e933]:
+                    - paragraph [ref=e934]: We can import products from your website. See how it works.
+                    - button "Start import" [ref=e936] [cursor=pointer]
+                - button "Discover Easy Charge" [ref=e938] [cursor=pointer]:
+                  - generic [ref=e939]:
+                    - img [ref=e941]
+                    - generic [ref=e943]: Discover Easy Charge
+                  - img [ref=e946]
+                - button "Explore Checkout Experience" [ref=e950] [cursor=pointer]:
+                  - generic [ref=e951]:
+                    - img [ref=e953]
+                    - generic [ref=e955]: Explore Checkout Experience
+                  - img [ref=e958]
+                - button "Monitor Your Growth" [ref=e962] [cursor=pointer]:
+                  - generic [ref=e963]:
+                    - img [ref=e965]
+                    - generic [ref=e967]: Monitor Your Growth
+                  - img [ref=e970]
+          - generic [ref=e974]:
+            - generic [ref=e976]: Products
+            - generic [ref=e977]:
+              - generic [ref=e979]:
+                - generic [ref=e980]:
+                  - generic [ref=e981]: Active Products
+                  - img [ref=e982]
+                - generic [ref=e984]: "9"
+                - generic [ref=e986]: Compared to last month
+              - generic [ref=e987]:
+                - generic [ref=e988]:
+                  - generic [ref=e989]:
+                    - generic [ref=e990]: Product Revenue
+                    - img [ref=e991]
+                  - generic [ref=e993]: $16,506.70
+                  - generic [ref=e994]:
+                    - generic [ref=e995]:
+                      - img [ref=e996]
+                      - generic [ref=e999]: +23.0%
+                    - generic [ref=e1000]: Compared to last month
+                - img "Tendency up" [ref=e1001]
+              - generic [ref=e1002]:
+                - generic [ref=e1003]:
+                  - generic [ref=e1004]:
+                    - generic [ref=e1005]: Products Sold
+                    - img [ref=e1006]
+                  - generic [ref=e1008]: "58"
+                  - generic [ref=e1009]:
+                    - generic [ref=e1010]:
+                      - img [ref=e1011]
+                      - generic [ref=e1014]: +1.8%
+                    - generic [ref=e1015]: Compared to last month
+                - img "Tendency up" [ref=e1016]
+            - generic [ref=e1017]:
+              - generic [ref=e1018]:
+                - button "Filters" [ref=e1019] [cursor=pointer]:
+                  - generic [ref=e1020]:
+                    - img [ref=e1022]
+                    - text: Filters
+                - button "Price" [ref=e1025] [cursor=pointer]:
+                  - generic [ref=e1026]:
+                    - text: Price
+                    - img [ref=e1028]
+              - generic [ref=e1031]:
+                - button "Import from website" [ref=e1032] [cursor=pointer]:
+                  - generic [ref=e1033]:
+                    - img [ref=e1036]
+                    - text: Import from website
+                - button "Add product" [expanded] [ref=e1039] [cursor=pointer]:
+                  - generic [ref=e1040]:
+                    - img [ref=e1042]
+                    - text: Add product
+            - table [ref=e1049]:
+              - rowgroup [ref=e1050]:
+                - row "Name Price Added On SKU" [ref=e1051]:
+                  - columnheader "Name" [ref=e1052] [cursor=pointer]:
+                    - generic [ref=e1053]:
+                      - text: Name
+                      - img [ref=e1054]
+                  - columnheader [ref=e1058]
+                  - columnheader "Price" [ref=e1059] [cursor=pointer]:
+                    - generic [ref=e1060]:
+                      - text: Price
+                      - img [ref=e1061]
+                  - columnheader "Added On" [ref=e1065] [cursor=pointer]:
+                    - generic [ref=e1066]:
+                      - text: Added On
+                      - img [ref=e1068]
+                  - columnheader "SKU" [ref=e1070]:
+                    - generic [ref=e1071]: SKU
+                  - columnheader [ref=e1072]
+              - rowgroup [ref=e1073]:
+                - row "Avatar Auto Test Product - $99.99 2026-04-22 10:05 PM GMT+5:30 @auto_test_product" [ref=e1074] [cursor=pointer]:
+                  - cell "Avatar Auto Test Product" [ref=e1075]:
+                    - generic [ref=e1079]:
+                      - img "Avatar" [ref=e1081]
+                      - generic [ref=e1082]: Auto Test Product
+                  - cell "-" [ref=e1083]:
+                    - generic [ref=e1085]: "-"
+                  - cell "$99.99" [ref=e1086]:
+                    - generic [ref=e1089]: $99.99
+                  - cell "2026-04-22 10:05 PM GMT+5:30" [ref=e1090]:
+                    - generic [ref=e1093]:
+                      - generic [ref=e1094]: 2026-04-22
+                      - generic [ref=e1095]: 10:05 PM GMT+5:30
+                  - cell "@auto_test_product" [ref=e1096]:
+                    - generic [ref=e1099]: "@auto_test_product"
+                  - cell [ref=e1100]:
+                    - button [ref=e1103]:
+                      - img [ref=e1104]
+                - row "Avatar Priority Support Plan - $199.99 2026-04-22 07:40 PM GMT+5:30 @sbx-support" [ref=e1107] [cursor=pointer]:
+                  - cell "Avatar Priority Support Plan" [ref=e1108]:
+                    - generic [ref=e1112]:
+                      - img "Avatar" [ref=e1114]
+                      - generic [ref=e1115]: Priority Support Plan
+                  - cell "-" [ref=e1116]:
+                    - generic [ref=e1118]: "-"
+                  - cell "$199.99" [ref=e1119]:
+                    - generic [ref=e1122]: $199.99
+                  - cell "2026-04-22 07:40 PM GMT+5:30" [ref=e1123]:
+                    - generic [ref=e1126]:
+                      - generic [ref=e1127]: 2026-04-22
+                      - generic [ref=e1128]: 07:40 PM GMT+5:30
+                  - cell "@sbx-support" [ref=e1129]:
+                    - generic [ref=e1132]: "@sbx-support"
+                  - cell [ref=e1133]:
+                    - button [ref=e1136]:
+                      - img [ref=e1137]
+                - row "Avatar Data Export Add-on - $29.99 2026-04-22 07:40 PM GMT+5:30 @sbx-export" [ref=e1140] [cursor=pointer]:
+                  - cell "Avatar Data Export Add-on" [ref=e1141]:
+                    - generic [ref=e1145]:
+                      - img "Avatar" [ref=e1147]
+                      - generic [ref=e1148]: Data Export Add-on
+                  - cell "-" [ref=e1149]:
+                    - generic [ref=e1151]: "-"
+                  - cell "$29.99" [ref=e1152]:
+                    - generic [ref=e1155]: $29.99
+                  - cell "2026-04-22 07:40 PM GMT+5:30" [ref=e1156]:
+                    - generic [ref=e1159]:
+                      - generic [ref=e1160]: 2026-04-22
+                      - generic [ref=e1161]: 07:40 PM GMT+5:30
+                  - cell "@sbx-export" [ref=e1162]:
+                    - generic [ref=e1165]: "@sbx-export"
+                  - cell [ref=e1166]:
+                    - button [ref=e1169]:
+                      - img [ref=e1170]
+                - row "Avatar API Access (Monthly) - $79.99 2026-04-22 07:40 PM GMT+5:30 @sbx-api-mo" [ref=e1173] [cursor=pointer]:
+                  - cell "Avatar API Access (Monthly)" [ref=e1174]:
+                    - generic [ref=e1178]:
+                      - img "Avatar" [ref=e1180]
+                      - generic [ref=e1181]: API Access (Monthly)
+                  - cell "-" [ref=e1182]:
+                    - generic [ref=e1184]: "-"
+                  - cell "$79.99" [ref=e1185]:
+                    - generic [ref=e1188]: $79.99
+                  - cell "2026-04-22 07:40 PM GMT+5:30" [ref=e1189]:
+                    - generic [ref=e1192]:
+                      - generic [ref=e1193]: 2026-04-22
+                      - generic [ref=e1194]: 07:40 PM GMT+5:30
+                  - cell "@sbx-api-mo" [ref=e1195]:
+                    - generic [ref=e1198]: "@sbx-api-mo"
+                  - cell [ref=e1199]:
+                    - button [ref=e1202]:
+                      - img [ref=e1203]
+                - row "Avatar Setup & Onboarding - $500.00 2026-04-22 07:40 PM GMT+5:30 @sbx-setup" [ref=e1206] [cursor=pointer]:
+                  - cell "Avatar Setup & Onboarding" [ref=e1207]:
+                    - generic [ref=e1211]:
+                      - img "Avatar" [ref=e1213]
+                      - generic [ref=e1214]: Setup & Onboarding
+                  - cell "-" [ref=e1215]:
+                    - generic [ref=e1217]: "-"
+                  - cell "$500.00" [ref=e1218]:
+                    - generic [ref=e1221]: $500.00
+                  - cell "2026-04-22 07:40 PM GMT+5:30" [ref=e1222]:
+                    - generic [ref=e1225]:
+                      - generic [ref=e1226]: 2026-04-22
+                      - generic [ref=e1227]: 07:40 PM GMT+5:30
+                  - cell "@sbx-setup" [ref=e1228]:
+                    - generic [ref=e1231]: "@sbx-setup"
+                  - cell [ref=e1232]:
+                    - button [ref=e1235]:
+                      - img [ref=e1236]
+                - row "Avatar Consultation Fee - $250.00 2026-04-22 07:40 PM GMT+5:30 @sbx-consult" [ref=e1239] [cursor=pointer]:
+                  - cell "Avatar Consultation Fee" [ref=e1240]:
+                    - generic [ref=e1244]:
+                      - img "Avatar" [ref=e1246]
+                      - generic [ref=e1247]: Consultation Fee
+                  - cell "-" [ref=e1248]:
+                    - generic [ref=e1250]: "-"
+                  - cell "$250.00" [ref=e1251]:
+                    - generic [ref=e1254]: $250.00
+                  - cell "2026-04-22 07:40 PM GMT+5:30" [ref=e1255]:
+                    - generic [ref=e1258]:
+                      - generic [ref=e1259]: 2026-04-22
+                      - generic [ref=e1260]: 07:40 PM GMT+5:30
+                  - cell "@sbx-consult" [ref=e1261]:
+                    - generic [ref=e1264]: "@sbx-consult"
+                  - cell [ref=e1265]:
+                    - button [ref=e1268]:
+                      - img [ref=e1269]
+                - row "Avatar Enterprise License - $999.00 2026-04-22 07:40 PM GMT+5:30 @sbx-lic-ent" [ref=e1272] [cursor=pointer]:
+                  - cell "Avatar Enterprise License" [ref=e1273]:
+                    - generic [ref=e1277]:
+                      - img "Avatar" [ref=e1279]
+                      - generic [ref=e1280]: Enterprise License
+                  - cell "-" [ref=e1281]:
+                    - generic [ref=e1283]: "-"
+                  - cell "$999.00" [ref=e1284]:
+                    - generic [ref=e1287]: $999.00
+                  - cell "2026-04-22 07:40 PM GMT+5:30" [ref=e1288]:
+                    - generic [ref=e1291]:
+                      - generic [ref=e1292]: 2026-04-22
+                      - generic [ref=e1293]: 07:40 PM GMT+5:30
+                  - cell "@sbx-lic-ent" [ref=e1294]:
+                    - generic [ref=e1297]: "@sbx-lic-ent"
+                  - cell [ref=e1298]:
+                    - button [ref=e1301]:
+                      - img [ref=e1302]
+                - row "Avatar Premium Service Package - $149.99 2026-04-22 07:40 PM GMT+5:30 @sbx-svc-prem" [ref=e1305] [cursor=pointer]:
+                  - cell "Avatar Premium Service Package" [ref=e1306]:
+                    - generic [ref=e1310]:
+                      - img "Avatar" [ref=e1312]
+                      - generic [ref=e1313]: Premium Service Package
+                  - cell "-" [ref=e1314]:
+                    - generic [ref=e1316]: "-"
+                  - cell "$149.99" [ref=e1317]:
+                    - generic [ref=e1320]: $149.99
+                  - cell "2026-04-22 07:40 PM GMT+5:30" [ref=e1321]:
+                    - generic [ref=e1324]:
+                      - generic [ref=e1325]: 2026-04-22
+                      - generic [ref=e1326]: 07:40 PM GMT+5:30
+                  - cell "@sbx-svc-prem" [ref=e1327]:
+                    - generic [ref=e1330]: "@sbx-svc-prem"
+                  - cell [ref=e1331]:
+                    - button [ref=e1334]:
+                      - img [ref=e1335]
+                - row "Avatar Basic Service Package - $49.99 2026-04-22 07:40 PM GMT+5:30 @sbx-svc-basic" [ref=e1338] [cursor=pointer]:
+                  - cell "Avatar Basic Service Package" [ref=e1339]:
+                    - generic [ref=e1343]:
+                      - img "Avatar" [ref=e1345]
+                      - generic [ref=e1346]: Basic Service Package
+                  - cell "-" [ref=e1347]:
+                    - generic [ref=e1349]: "-"
+                  - cell "$49.99" [ref=e1350]:
+                    - generic [ref=e1353]: $49.99
+                  - cell "2026-04-22 07:40 PM GMT+5:30" [ref=e1354]:
+                    - generic [ref=e1357]:
+                      - generic [ref=e1358]: 2026-04-22
+                      - generic [ref=e1359]: 07:40 PM GMT+5:30
+                  - cell "@sbx-svc-basic" [ref=e1360]:
+                    - generic [ref=e1363]: "@sbx-svc-basic"
+                  - cell [ref=e1364]:
+                    - button [ref=e1367]:
+                      - img [ref=e1368]
+    - button "AI Analytics Assistant" [ref=e1372] [cursor=pointer]:
+      - img [ref=e1373]
+    - generic [ref=e1378]:
+      - generic [ref=e1379]:
+        - heading "AI Analytics Assistant" [level=5] [ref=e1380]
+        - generic [ref=e1381]:
+          - button "Chat History" [ref=e1382] [cursor=pointer]:
+            - img [ref=e1383]
+          - button "New Chat" [ref=e1385] [cursor=pointer]:
+            - img [ref=e1386]
+        - button [ref=e1388] [cursor=pointer]:
+          - img [ref=e1389]
+      - generic [ref=e1392]:
+        - generic [ref=e1394]:
+          - heading "Ask me anything about your business data" [level=4] [ref=e1395]
+          - generic [ref=e1396]:
+            - button "Show me daily revenue for the last 30 days" [ref=e1397] [cursor=pointer]
+            - button "Show me my top 10 customers by spending" [ref=e1398] [cursor=pointer]
+            - button "Show me subscription breakdown by status" [ref=e1399] [cursor=pointer]
+            - button "Show me my best-selling products" [ref=e1400] [cursor=pointer]
+            - button "Show me daily transaction volume this month" [ref=e1401] [cursor=pointer]
+            - button "Show me revenue by order type" [ref=e1402] [cursor=pointer]
+        - generic [ref=e1403]:
+          - textbox "Ask about your data..." [ref=e1404]
+          - button "Send" [disabled] [ref=e1405]:
+            - img [ref=e1406]
+  - alert [ref=e8]: Products | EPD Commerce
+  - menu "Add product" [active] [ref=e1409]:
+    - menuitem "Add manually" [ref=e1410] [cursor=pointer]:
+      - generic [ref=e1411]: Add manually
+    - menuitem "Add through URL" [ref=e1412] [cursor=pointer]:
+      - generic [ref=e1413]: Add through URL
